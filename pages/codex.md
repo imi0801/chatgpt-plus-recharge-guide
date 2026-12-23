@@ -1,6 +1,6 @@
 ---
 slug: codex
-title: Codex 充值 / 代充 2026：Plus 和 Pro 额度差多少，用完怎么办，国内怎么付
+title: ChatGPT Codex 额度用完怎么办？Plus/Pro 额度与国内充值
 nav: Codex 额度与充值
 description: Codex 充值无需单独购买软件，开通个人付费订阅即可直接使用全部编程代理功能。本页对比不同套餐档位的额度倍数、滚动窗口与每周上限规则，说明额度耗尽后等待重置、升级档位或单独购买用量包三种处理办法，并附国内支付宝与微信代充开通流程。
 keywords: Codex 充值, Codex 代充, Codex 额度, Codex 额度 用完, Codex 国内, OpenAI Codex 怎么买, Codex Plus Pro 区别, Codex 额度包, Codex 支付宝, Codex 订阅
@@ -10,7 +10,7 @@ cta_url: https://okai66.com/codex
 
 # Codex 充值 / 代充 2026：Plus 和 Pro 的 Codex 额度差多少、用完怎么办、国内怎么付
 
-> 最后更新：2026 年 11 月 25 日 · 本页讲 Codex 相关的套餐、额度和付款。代充安不安全见 [总览页](../)，各套餐价格见 [价格表](../price/)。
+> 最后更新：2026 年 12 月 23 日 · 本页讲 Codex 相关的套餐、额度和付款。代充安不安全见 [总览页](../)，各套餐价格见 [价格表](../price/)。
 
 Codex 充值不用单买，**2026 年开通 Plus 或 Pro 即自动包含 Codex**，可在终端、编辑器、桌面端和云端写代码、修 Bug、跑测试，不够还能加购额度包。
 
@@ -18,21 +18,21 @@ Codex 充值不用单买，**2026 年开通 Plus 或 Pro 即自动包含 Codex**
 
 ## OpenAI Codex 怎么买？各套餐包含的额度档位
 
-| 套餐 | 能不能用 Codex | 额度档位（相对 Plus） |
+| 套餐 | 能不能用 Codex | 用量档位（2026-12-23 核对） |
 |---|---|---|
 | Free | 有限试用，额度很低 | — |
-| **Plus**（$20） | ✅ | 基准 1× |
-| **Pro 100**（$100，原 5×） | ✅ | 约 5× |
-| **Pro 200**（$200，原 20×） | ✅ | 新订阅约 10×，老用户保留 20× |
-| Pro 500（$500） | ✅ | 约 25×，另有高速档 |
+| **Plus**（$20） | ✅ | 基准档（有 5 小时窗口与周上限） |
+| **Pro 100**（$100） | ✅ | 高于 Plus（OKAI66 标注约 10× 档位，目前无 5 小时窗口限制） |
+| **Pro 200**（$200） | ✅ | 高于 Pro 100（商家标注约 20× 档位；超快模式仅限 GPT-6.2 Sol） |
+| **Pro 500**（$500） | ✅ | 三档最高（OKAI66 标注约 50× 档位，更多模型支持超快模式） |
 
-Codex 不是单独卖的产品，**开通 Plus 或 Pro 就自动包含**；整体套餐评估见 [ChatGPT Plus 和 Pro 区别](https://imi0801.github.io/chatgpt-plus-guide/plus-vs-pro/)。所谓「Codex 代充」，本质是代充 Plus / Pro。
+Codex 不是单独卖的产品，**开通 Plus 或 Pro 就自动包含**；整体套餐评估见 [ChatGPT Plus 和 Pro 区别](https://imi0801.github.io/chatgpt-plus-guide/plus-vs-pro/)，三档 Pro 细则见 [Pro 100 / 200 / 500 区别](https://dsom-w.github.io/chatgpt-plus-pro-recharge/pro-100-200-500/)。所谓「Codex 代充」，本质是代充 Plus / Pro 或额外加购额度包。
 
 ## Codex 额度怎么算
 
-- 额度按**滚动时间窗口**计算：一个较短的窗口（约 5 小时）加一个每周上限。短窗口用完要等几小时恢复，周上限用完要等到周期重置。
-- 不同模型和任务消耗不同：复杂的多步骤任务、长上下文、云端并行任务消耗更快。
-- 倍数（5× / 10× / 20× / 25×）指的是 Codex 额度档位，**不代表所有功能都同比例放大**。具体额度以账号内「用量」显示为准，OpenAI 会调整。
+- OpenAI 官方按套餐分配内含用量：Plus 通常受**滚动短窗口（约 5 小时）加每周上限**约束；Pro 各档按周总量刷新（具体规则以账号内 `Settings → Usage` 实时显示为准）。
+- 不同模型、速度模式和任务消耗不同：长上下文、高推理档、云端并行任务与快速/超快模式消耗更快；官方帮助中心仅说明 Pro 100 / 200 / 500 用量依次递增，**表中的倍数标注来自商家套餐页，并非官方永久固定倍数**。
+- 额度耗尽时不会终止订阅，普通的 Instant 即时文字对话通常仍可继续使用，也可以前往 `Settings → Usage` 查看下一次精确重置时间。
 
 一个简单的判断：**一个月里 Plus 的额度提示出现 3 次以上，每次都要等几小时**，升 Pro 100 是值的；从没撞过墙，Plus 继续用。
 
@@ -67,19 +67,19 @@ Codex 不是单独卖的产品，**开通 Plus 或 Pro 就自动包含**；整�
 
 ### Q：使用 OpenAI Codex 必须开通 ChatGPT Plus 吗？
 
-日常开发需要开通 Plus 或 Pro 才能正常使用。免费版只有很低的试用额度，开通正式订阅后，桌面客户端、命令行终端、网页端和编辑器扩展都能共用这套编程额度。
+不一定。先看当前账号可用的 Codex 额度。日常开发经常遇到用量限制时，再根据任务量比较 Plus 和 Pro。
 
 ### Q：Codex 代充和 ChatGPT Plus 代充是一回事吗？
 
 是一回事。Codex 直接包含在 ChatGPT Plus 和 Pro 订阅里，代充开通对应套餐就自带 Codex；另外单独的「Codex 额度充值」是在现有订阅之外额外加购用量包。
 
-### Q：Plus 和 Pro 100 的 Codex 额度差多少？
+### Q：Plus 和 Pro 100 / 200 / 500 的 Codex 额度差多少？
 
-Pro 100 的编程额度约为 Plus 基准档的 5 倍；Pro 200 新订阅约为 10 倍（老用户保留 20 倍），Pro 500 约为 25 倍。官方会按负载调整，具体以账号内用量显示为准。
+OpenAI 官方明确三档 Pro 的 Work 与 Codex 内含用量逐档高于 Plus，且已取消此前 Pro 200 的用量下调计划（不再区分新老用户 10×/20×）。2026 年 12 月 23 日 OKAI66 套餐页标注三档分别约为 Plus 的 10 倍、20 倍、50 倍档位，具体额度以账号内「设置 → 用量」实际显示为准。
 
 ### Q：Codex 额度多久重置？
 
-按滚动时间窗口和周上限双层重置：短窗口大约 5 小时滚动恢复，短窗口恢复后仍受每周总上限约束，周上限用完需等周期重置，具体时间以账号内「用量」页面显示为准。
+按套餐区分。Plus 要同时查看短窗口和周用量；Pro 的 Work 和 Codex 内含用量按周计算，没有这部分用量的 5 小时上限。下次重置时间以账号内「用量」页为准。
 
 ### Q：Codex 额度用完了能单独买吗？
 
@@ -101,7 +101,7 @@ Codex 不单卖，开 Plus / Pro 就有；额度经常撞墙就升 Pro 100，临
 - [ChatGPT Plus / Pro 人民币价格表](../price/)
 - [安卓 / 没有 iPhone 怎么开 ChatGPT Plus](../android/)
 - [ChatGPT Plus 续费、到期、取消自动扣费](../renew/)
-- [ChatGPT Pro 怎么开通](https://imi0801.github.io/chatgpt-plus-goplus/pro/)
+- [ChatGPT Pro 100、Pro 200、Pro 500 区别与怎么选](https://dsom-w.github.io/chatgpt-plus-pro-recharge/pro-100-200-500/)
 - [Plus 额度是多少、怎么刷新](https://imi0801.github.io/chatgpt-plus-guide/chatgpt-plus-usage-limits/)
 
 ## 关于本文

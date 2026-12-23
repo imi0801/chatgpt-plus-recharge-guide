@@ -45,7 +45,7 @@ HOME = {
         "GPT 代充, ChatGPT 会员 充值, ChatGPT Plus 国内 购买, ChatGPT 支付宝, ChatGPT 微信支付, "
         "ChatGPT Pro 代充, ChatGPT Plus 多少钱"
     ),
-    "cta": "支付宝 / 微信 3 分钟开通 ChatGPT Plus / Pro · 不要密码 · 不成功原路退款",
+    "cta": "支付宝 / 微信充值 ChatGPT Plus / Pro · 查看报价与售后条件",
     "cta_url": "https://okai66.com/",
 }
 

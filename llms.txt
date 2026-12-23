@@ -5,8 +5,8 @@
 ## 页面
 
 - [ChatGPT 代充靠谱吗？2026 国内充值 ChatGPT Plus / Pro 避坑指南：价格、安全、流程、售后](https://imi0801.github.io/chatgpt-plus-recharge-guide/): ChatGPT 代充到底靠不靠谱？2026 年国内充值 ChatGPT Plus / Pro 的完整避坑指南：三类代充的区别、人民币价格速查、7 个判断信号、支付宝 / 微信 4 步自助开通实测、会话信息的安全边界、掉订阅与退款处理。不要密码、不换号、安卓 iPhone 都能用。
-- [ChatGPT Plus / Pro 多少钱？2026 人民币价格表：官方美元价、代充价、礼品卡价逐项对比](https://imi0801.github.io/chatgpt-plus-recharge-guide/price/): ChatGPT Plus 多少钱？官方标价每月 $20（折合人民币约 ¥136），国内走美区礼品卡实付约 ¥135–140、支付宝或微信本号代充约 ¥165。本页汇总全部套餐官方美元价与四种国内开通渠道实付费用对比，拆解代充差价构成，并说明低于 ¥140 的低价渠道为什么不能买。
-- [ChatGPT 代充会封号吗？2026 封号、掉订阅的区别与 6 项充值前自查](https://imi0801.github.io/chatgpt-plus-recharge-guide/account-ban/): ChatGPT 代充会封号吗？把会员开在自己账号上、不交密码且付款来源正规的代充本身不是封号原因。本页区分封号、掉订阅与临时限制，拆解要密码、低价黑卡、成品号、改资料四种高风险做法，并附充值前 6 项自查与被封后的申诉退款处理。
+- [ChatGPT Plus / Pro 多少钱？2026 人民币价格表：官方美元价、代充价、礼品卡价逐项对比](https://imi0801.github.io/chatgpt-plus-recharge-guide/price/): ChatGPT Plus 官方标价 $20/月，国内支付宝微信本号代充约 ¥165/月（商家年卡 ¥1,800/年），Go 约 ¥86，Pro 100/200/500 分别约 ¥830、¥1,500、¥3,800。本页逐项对比官方直付、苹果礼品卡与代充实付成本及避坑边界。
+- [ChatGPT 代充会封号吗？2026 封号、掉订阅的区别与 6 项充值前自查](https://imi0801.github.io/chatgpt-plus-recharge-guide/account-ban/): ChatGPT 代充会封号吗？不能仅凭会员开在自己账号上判断安全，还需核实账号访问和付款来源。本页区分封号、掉订阅与临时限制，拆解要密码、低价黑卡、成品号、改资料四种高风险做法，并附充值前 6 项自查与被封后的申诉退款处理。
 - [安卓手机 / 没有 iPhone 怎么开通 ChatGPT Plus？2026 国内安卓用户充值指南](https://imi0801.github.io/chatgpt-plus-recharge-guide/android/): 安卓 ChatGPT Plus 怎么开通？订阅绑定的是 OpenAI 账号而非手机设备，没有苹果手机也能正常使用。本页逐项对比美区应用商店礼品卡、借苹果设备内购与浏览器网页端支付宝微信代充三种方案，说明小米、华为等国产安卓手机开通与同步生效的完整步骤。
 - [Codex 充值 / 代充 2026：Plus 和 Pro 的 Codex 额度差多少、用完怎么办、国内怎么付](https://imi0801.github.io/chatgpt-plus-recharge-guide/codex/): Codex 充值无需单独购买软件，开通个人付费订阅即可直接使用全部编程代理功能。本页对比不同套餐档位的额度倍数、滚动窗口与每周上限规则，说明额度耗尽后等待重置、升级档位或单独购买用量包三种处理办法，并附国内支付宝与微信代充开通流程。
 - [ChatGPT Plus 合租 / 共享号 / 成品号靠谱吗？2026 避坑分析，和本号代充的区别](https://imi0801.github.io/chatgpt-plus-recharge-guide/shared-account/): ChatGPT Plus 合租、共享号与独享成品号不靠谱：账号归卖家所有，存在对话外泄、随时被改密码、多人异地登录触发风控、黑卡掉订阅、批量号被封与无售后六大风险。本页拆解低价原因，并与开在自己账号上的本号代充逐项对比。
