@@ -276,7 +276,7 @@ def build_page(meta, body_md, all_pages, tpl):
     ld = [{
         "@context": "https://schema.org", "@type": "Article",
         "headline": h1, "description": meta["description"], "inLanguage": "zh-CN",
-        "image": OG_IMAGE, "datePublished": PUBLISHED, "dateModified": modified,
+        "image": OG_IMAGE, "datePublished": meta.get("published", PUBLISHED), "dateModified": modified,
         "author": {"@type": "Person", "name": AUTHOR, "url": "https://github.com/" + AUTHOR},
         "publisher": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL},
         "mainEntityOfPage": url,
@@ -320,7 +320,8 @@ def main():
             assert meta.get(k), f"{path}: missing front matter `{k}`"
         pages.append((meta, body))
     # Navigation order is set here; glob order is alphabetical.
-    order = ["", "price", "account-ban", "android", "codex", "shared-account", "renew"]
+    order = ["", "price", "pro-cost", "annual-cost", "android", "codex", "codex-tokens",
+             "account-ban", "shared-account", "renew"]
     pages.sort(key=lambda p: order.index(p[0]["slug"]) if p[0]["slug"] in order else 99)
     metas = [m for m, _ in pages]
 

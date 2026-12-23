@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codex Plus 有多少 Token？用量、API 区别与实测法</title>
+<meta name="description" content="Codex Plus 有多少 Token？OpenAI 不对 Plus 订阅公布固定 Token 总数，而是按短窗口与每周上限动态核算。本页先分清订阅用量、单次上下文窗口与 API Key 按量计费三件事，再给出可直接执行的两次读数任务测法、自算示例与省额度实操。">
+<meta name="keywords" content="Codex Plus 有多少 Token, Codex Token 限制, ChatGPT Plus Codex 额度, Codex 用量测算, Codex 订阅和 API 区别, Codex 上下文窗口, Codex 5 小时限制, Codex 额度消耗快">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="imi0801">
+<meta name="applicable-device" content="pc,mobile">
+<meta http-equiv="Cache-Control" content="no-transform">
+<link rel="canonical" href="https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-tokens/">
+<link rel="alternate" hreflang="zh-CN" href="https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-tokens/">
+<link rel="alternate" hreflang="x-default" href="https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-tokens/">
+<link rel="sitemap" type="application/xml" href="../sitemap.xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="ChatGPT 充值避坑指南">
+<meta property="og:title" content="Codex Plus 有多少 Token？用量、API 区别与实测法">
+<meta property="og:description" content="Codex Plus 有多少 Token？OpenAI 不对 Plus 订阅公布固定 Token 总数，而是按短窗口与每周上限动态核算。本页先分清订阅用量、单次上下文窗口与 API Key 按量计费三件事，再给出可直接执行的两次读数任务测法、自算示例与省额度实操。">
+<meta property="og:url" content="https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-tokens/">
+<meta property="og:image" content="https://imi0801.github.io/chatgpt-plus-recharge-guide/images/chatgpt/1-1-plans.webp">
+<meta property="article:modified_time" content="2026-12-24">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Codex Plus 有多少 Token？用量、API 区别与实测法">
+<meta name="twitter:description" content="Codex Plus 有多少 Token？OpenAI 不对 Plus 订阅公布固定 Token 总数，而是按短窗口与每周上限动态核算。本页先分清订阅用量、单次上下文窗口与 API Key 按量计费三件事，再给出可直接执行的两次读数任务测法、自算示例与省额度实操。">
+<meta name="twitter:image" content="https://imi0801.github.io/chatgpt-plus-recharge-guide/images/chatgpt/1-1-plans.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%BE%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Codex Plus 有多少 Token？订阅用量、上下文与 API 区别及任务自测方法",
+  "description": "Codex Plus 有多少 Token？OpenAI 不对 Plus 订阅公布固定 Token 总数，而是按短窗口与每周上限动态核算。本页先分清订阅用量、单次上下文窗口与 API Key 按量计费三件事，再给出可直接执行的两次读数任务测法、自算示例与省额度实操。",
+  "inLanguage": "zh-CN",
+  "image": "https://imi0801.github.io/chatgpt-plus-recharge-guide/images/chatgpt/1-1-plans.webp",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "author": {
+   "@type": "Person",
+   "name": "imi0801",
+   "url": "https://github.com/imi0801"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "ChatGPT 充值避坑指南",
+   "url": "https://imi0801.github.io/chatgpt-plus-recharge-guide/"
+  },
+  "mainEntityOfPage": "https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-tokens/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "ChatGPT Plus 的 Codex 到底能用多少百万 Token？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "官方没有公布固定 Token 总数。订阅用量按滚动短窗口与每周上限动态计算，且会因模型选择、推理深度、上下文长度和系统负载变化；想知道自己还能跑多久，以账号内 Settings → Usage 或 Codex /status 的实时读数为准。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "我在 ChatGPT 网页里聊天，会占用 Codex Plus 的额度吗？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "高阶推理对话、语音、生图等功能与 Codex 通常共用账号的订阅用量池，会互相影响剩余比例；但日常基础的 Instant 即时文字对话通常不消耗这部分上限，即使 Codex 撞墙也能继续查资料。具体划分以账号内「用量」页说明为准。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Codex 额度用完后，可以直接换成 API Key 继续跑吗？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "支持 API Key 的环境可使用独立的 API 计费。先在开发者平台查看授权组织、价格与用量，设置费用提醒；预算提醒不一定会自动停用。不要把密钥发给别人、写进代码库或放进截图。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "买 Codex 额度包（Credits）和充 OpenAI API 余额是一回事吗？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "不是一回事。ChatGPT 账号内用于延续订阅任务的个人用量 credits 只服务于 ChatGPT / Codex 订阅体系，与 OpenAI API Platform 的开发者接口余额、以及 Apple / Google 商店余额相互独立，不能互相划转。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "同样是 Plus，为什么别人能跑一下午，我半小时就提示限额？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "最常见的三个差别是：单个会话积累了过长历史记录、每次任务让 Codex 扫描了整个仓库大目录，或全程开着高推理档位反复重试。按正文「新开会话 + 指定文件 + 两次读数测法」跑一轮，通常就能定位出消耗大头。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Pro 100 比 Plus 的 Codex 额度多多少，有没有 5 小时限制？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "按 OpenAI 帮助中心口径，Pro 100 / 200 / 500 的 Work 与 Codex 内含用量逐档高于 Plus，且按周总量核算（没有这部分用量的 5 小时窗口上限）。具体剩余额度以账号内显示为准；第三方平台标注的倍数仅供参考，不是官方固定承诺，详述见 Codex 充值指南。"
+    }
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "代充靠谱吗（总览）",
+    "item": "https://imi0801.github.io/chatgpt-plus-recharge-guide/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Codex Token 测算",
+    "item": "https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-tokens/"
+   }
+  ]
+ }
+]</script>
+<style>
+:root{--bg:#fff;--fg:#1f2328;--muted:#59636e;--border:#d1d9e0;--link:#0969da;--code:#f6f8fa;--tip:#1a7f37;--tipbg:#f0fff4;--warn:#9a6700;--warnbg:#fff8c5;--quote:#656d76;--accent:#4f46e5;--accent-fg:#fff;--bar:#111827;--bar-fg:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--muted:#9198a1;--border:#30363d;--link:#4493f8;--code:#161b22;--tip:#3fb950;--tipbg:#12261e;--warn:#d29922;--warnbg:#272115;--quote:#9198a1;--accent:#6366f1;--bar:#161b22}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:56px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;word-break:break-word;padding-bottom:84px}
+main{max-width:860px;margin:0 auto;padding:16px 16px 48px}
+h1{font-size:1.65em;line-height:1.3;margin:.5em 0 .6em}
+h2{font-size:1.38em;margin:2em 0 .6em;padding-bottom:.3em;border-bottom:1px solid var(--border)}
+h3{font-size:1.15em;margin:1.6em 0 .5em}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+p{margin:.8em 0}
+hr{border:0;border-top:1px solid var(--border);margin:2em 0}
+blockquote{margin:1em 0;padding:.2em 1em;border-left:4px solid var(--border);color:var(--quote)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;background:var(--code);padding:.15em .4em;border-radius:4px}
+pre{background:var(--code);padding:12px;border-radius:6px;overflow:auto}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;border:1px solid var(--border);border-radius:6px;display:block;margin:.6em 0}
+.table-wrap{overflow-x:auto;margin:1em 0;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;min-width:100%;font-size:.93em}
+th,td{border:1px solid var(--border);padding:7px 11px;text-align:left;vertical-align:top}
+th{background:var(--code);font-weight:600}
+ul,ol{padding-left:1.6em}li{margin:.25em 0}
+.site-nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--border);margin:0 -16px 8px;padding:0 16px;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+.site-nav a{display:inline-block;padding:12px 10px;font-size:.92em;color:var(--muted);border-bottom:2px solid transparent}
+.site-nav a[aria-current]{color:var(--fg);font-weight:600;border-bottom-color:var(--accent)}
+.site-head{font-size:.86em;color:var(--muted);margin:10px 0 0}
+.site-head a{color:var(--muted)}
+.alert{margin:1.2em 0;padding:1em 1.1em;border:1px solid var(--tip);border-left-width:5px;background:var(--tipbg);border-radius:8px}
+.alert .alert-title{margin:0 0 .3em;font-weight:700;color:var(--tip)}
+.alert.warning,.alert.caution,.alert.important{border-color:var(--warn);background:var(--warnbg)}
+.alert.warning .alert-title,.alert.caution .alert-title,.alert.important .alert-title{color:var(--warn)}
+.alert p{margin:.45em 0}
+.cta-wrap{margin:1.2em 0}
+.cta{display:inline-block;background:var(--accent);color:var(--accent-fg)!important;padding:12px 20px;border-radius:10px;font-weight:700;line-height:1.35;box-shadow:0 2px 8px rgba(79,70,229,.3);transition:transform .08s,filter .15s}
+.cta:hover{text-decoration:none;filter:brightness(1.08);transform:translateY(-1px)}
+.alert .cta{display:block;text-align:center;font-size:1.05em;margin:.6em 0}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--bar);color:var(--bar-fg);padding:10px 14px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.18)}
+.sticky-in{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.sticky-text{flex:1;font-size:.92em;line-height:1.35;min-width:0}
+.sticky .cta{padding:10px 16px;font-size:.95em;white-space:nowrap;box-shadow:none}
+.sticky-x{background:none;border:0;color:var(--bar-fg);opacity:.7;font-size:20px;line-height:1;padding:4px 6px;cursor:pointer}
+.sticky-x:hover{opacity:1}
+body.no-sticky{padding-bottom:24px}body.no-sticky .sticky{display:none}
+@media (max-width:520px){.sticky-text{font-size:.84em}.sticky .cta{padding:9px 12px;font-size:.9em}}
+.site-foot{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);font-size:.88em;color:var(--muted)}
+</style>
+<script defer src="../tracking.js"></script>
+<script defer src="https://abc.okai66.com/script.js" data-website-id="0e83a794-19dc-41da-a562-d7f9cabfa6ac" data-domains="imi0801.github.io" data-before-send="cleanGuideEvent" data-exclude-search="true" data-exclude-hash="true"></script>
+</head>
+<body data-repo="04" data-page="codex-tokens" data-from="/chatgpt-plus-recharge-guide/codex-tokens/">
+<main>
+<nav class="site-nav" aria-label="站内导航"><a href="../">代充靠谱吗（总览）</a><a href="../price/">人民币价格表</a><a href="../pro-cost/">Pro 怎么买便宜</a><a href="../annual-cost/">一年多少钱</a><a href="../android/">安卓用户开通</a><a href="../codex/">Codex 额度与充值</a><a href="../codex-tokens/" aria-current="page">Codex Token 测算</a><a href="../account-ban/">代充会封号吗</a><a href="../shared-account/">合租共享号靠谱吗</a><a href="../renew/">续费与到期</a></nav>
+<p class="site-head"><a href="../">ChatGPT 充值避坑指南</a> · <a href="https://github.com/imi0801/chatgpt-plus-recharge-guide" target="_blank" rel="noopener">GitHub 仓库</a> · <time datetime="2026-12-24">更新于 2026-12-24</time></p>
+<article>
+<h1>Codex Plus 有多少 Token？订阅用量、上下文与 API 区别及任务自测方法</h1>
+<blockquote>
+<p>最后更新：2026 年 12 月 24 日 · 本页不讲新手注册与登录验证，只讲「Codex Plus 的用量怎么理解、怎么自己测、怎么省」。套餐购买与手机号验证见 <a href="../codex/">Codex 充值指南</a>，Pro 档位比价与估算见 <a href="../pro-cost/">ChatGPT Pro 怎么买便宜</a>。</p>
+</blockquote>
+<p><strong>用 ChatGPT Plus 登录 Codex，没有一个固定的“每月几百万 Token”答案。</strong> 先在“设置 → 用量”看 5 小时和每周两个窗口。两项都还有余量，才可以继续使用这部分内含额度。想估计还能改几个模块，用同一个任务前后的两组读数，比把百分比换成 Token 更有用。</p>
+<p class="cta-wrap"><a class="cta" data-entry="article_top_codex" data-position="article_top" data-intent="codex" data-to="/codex" data-campaign="codex-tokens" href="https://okai66.com/codex?utm_source=imi0801-recharge-guide&amp;utm_medium=pages&amp;utm_campaign=codex-tokens&amp;utm_content=article_top_codex" target="_blank" rel="noopener">Codex 额度不够？查看 Plus / Pro 与额度包：okai66.com/codex →</a></p>
+<h2 id="先分清三件事订阅用量上下文窗口api-key">先分清三件事：订阅用量、上下文窗口、API Key</h2>
+<p>很多人问“Codex Plus 有多少 Token”，其实是把三个完全不同的概念混在了一起：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>概念</th>
+<th>它管什么</th>
+<th>计量与刷新方式</th>
+<th>在哪里看 / 怎么付钱</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>① 订阅用量（Plus / Pro Allowance）</strong></td>
+<td>你在一段时间里能跑多少次高阶对话与 Codex 编码任务</td>
+<td>Plus 受<strong>短窗口（约 5 小时）+ 每周上限</strong>双层约束；Pro 的 Work 与 Codex 内含用量按周计算；按窗口自动重置</td>
+<td>ChatGPT <code>Settings → Usage</code> 或 Codex <code>/status</code>；随 Plus / Pro 订阅包含，用完可在支持账号加购个人 credits</td>
+</tr>
+<tr>
+<td><strong>② 上下文窗口</strong></td>
+<td>模型一次能同时处理多少代码、日志与历史信息</td>
+<td>按模型能容纳的 Token 计量，长对话可能需要压缩或分段</td>
+<td>新开对话可减少历史上下文，不能重置订阅额度</td>
+</tr>
+<tr>
+<td><strong>③ API Key 按量计费</strong></td>
+<td>你用开发者平台密钥调用的服务</td>
+<td>依模型及服务计费，可能涉及输入、缓存、输出 Token 等，另有 API 速率限制</td>
+<td>到对应 API 组织查用量与费用，和 Plus 分账</td>
+</tr>
+</tbody>
+</table></div>
+<p>两条最容易踩坑的边界：</p>
+<ul>
+<li><strong>买了 ChatGPT Plus 不会送 API Key 余额</strong>；反过来在开发者平台充了 API 余额也不会把 ChatGPT 网页账号变成 Plus。</li>
+<li><strong>长上下文可能更耗用量</strong>。如果只改一处拼写错误，先指明文件和行号，让工具不必重新读完整的历史日志。</li>
+</ul>
+<h2 id="测一次手里的任务还够跑几轮">测一次：手里的任务还够跑几轮？</h2>
+<p>先从一周内会重复做的工作里选一件。用相同模型和推理设置测 2–3 轮，记录最大值和最小值。下面是一种记录方法。</p>
+<h3 id="第-1-步把日常编码拆成-3-种标准样本">第 1 步：把日常编码拆成 3 种标准样本</h3>
+<p>不要拿“随便聊两句”测，挑你每周真实会做的三类任务：</p>
+<ul>
+<li><strong>T1（轻量修改）</strong>：定位单个文件的报错，改 10–30 行代码并补 1 个单元测试。</li>
+<li><strong>T2（单模块开发）</strong>：新写或改造 1 个独立业务模块（涉及 3–5 个文件），含跑测试与修 1–2 轮报错。</li>
+<li><strong>T3（跨目录重构）</strong>：需要 Codex 读取多个目录、跨 8 个以上文件联动修改并反复跑全量测试。</li>
+</ul>
+<h3 id="第-2-步任务前后各读一次真实读数">第 2 步：任务前后各读一次真实读数</h3>
+<ol>
+<li>开始前确认没有其他标签页在跑深度研究、生图或后台 Codex 任务（避免共享用量池干扰读数）。</li>
+<li>在 Codex 终端运行 <code>/status</code>，或打开 ChatGPT 的 <code>Settings → Usage</code>，记下<strong>当前短窗口剩余比例（<code>S1</code>）</strong>、<strong>周剩余比例（<code>W1</code>）</strong>和开始时间。</li>
+<li>完整做完 1 轮标准任务（例如 T2）后，立刻再查一次 <code>/status</code> 或 <code>Settings → Usage</code>，记下<strong>短窗口剩余（<code>S2</code>）</strong>与<strong>周剩余（<code>W2</code>）</strong>。</li>
+<li>用前后剩余百分比相减，得到单轮消耗的百分点：短窗口为 S1 − S2，周额度为 W1 − W2。若中途发生重置、显示尚未刷新或差值为 0，不能直接相除，等读数更新或多测几轮。</li>
+</ol>
+<h3 id="第-3-步对照自算示例判断该省着用买包还是升档">第 3 步：对照自算示例，判断该省着用、买包还是升档</h3>
+<blockquote>
+<p><strong>示例声明</strong>：下表中的 <code>S1/S2</code> 与 <code>W1/W2</code> 均为<strong>假设读数示例</strong>，仅用来演示计算步骤，不代表所有代码库或当前版本的固定消耗；请替换为你自己测得的两次读数。</p>
+</blockquote>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>任务类型（假设样本）</th>
+<th>短窗口前后读数 <code>S1 → S2</code></th>
+<th>单轮短窗口消耗 <code>ΔS</code></th>
+<th>周额度前后读数 <code>W1 → W2</code></th>
+<th>单轮周消耗 <code>ΔW</code></th>
+<th>以本轮结束后的余量估算</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T1 轻量改 Bug</td>
+<td>100% → 95%</td>
+<td>5 个百分点</td>
+<td>100% → 99%</td>
+<td>1 个百分点</td>
+<td>余量够做约 19 轮，短窗口先用完</td>
+</tr>
+<tr>
+<td>T2 单模块开发和测试</td>
+<td>95% → 75%</td>
+<td>20 个百分点</td>
+<td>99% → 94%</td>
+<td>5 个百分点</td>
+<td>当前还能跑约 3 个完整任务</td>
+</tr>
+<tr>
+<td>T3 跨目录重构</td>
+<td>75% → 40%</td>
+<td>35 个百分点</td>
+<td>94% → 82%</td>
+<td>12 个百分点</td>
+<td>当前约剩 1 个完整任务</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>以 T2 为例：</strong> 短窗口还剩 75%，75 ÷ 20 = 3.75；周额度还剩 94%，94 ÷ 5 = 18.8。假设重置前不做别的任务，两者取小、舍去小数，眼下大约够做 3 轮。短窗口重置后要再算，周额度不会跟着补满。</p>
+<ul>
+<li><strong>只撞短窗口、周额度还剩很多（例如周剩余 &gt; 40%）</strong>：多数是单次任务太集中或上下文过长，先按下一节优化工作流即可，不一定需要立刻升 Pro。</li>
+<li>平时够用、偶尔赶发版：比较等待重置的时间和额外用量的成本。只有账号实际支持，才考虑另购 credits。</li>
+<li>连续两周在周中就耗尽额度：按 <a href="../pro-cost/">Pro 100 实付成本</a>比较升级和按需加购，先查原平台升档时如何处理剩余天数。</li>
+</ul>
+<h2 id="4-个减少无效消耗的习惯">4 个减少无效消耗的习惯</h2>
+<p>先看工具有没有反复读取无关材料：</p>
+<ol>
+<li><strong>不同任务分开开会话。</strong> 修完 A 模块，另开一条对话再改 B 模块。若 B 依赖前面的结果，只带上需要的接口和验收条件。</li>
+<li><strong>先指明文件路径，再让 Codex 动手。</strong> 不要只丢一句“帮我查全项目为什么报错”，把报错栈和目标文件路径直接贴给它，减少代理反复全库检索的轮次。</li>
+<li><strong>过滤无关大目录。</strong> 通过忽略规则避开 <code>node_modules</code>、构建产物、大体积日志或静态资源，不让工具把无用文件读进上下文。</li>
+<li><strong>分清聊天和编程任务。</strong> 简单的语法问题可以在 ChatGPT 里用普通文字问答解决。切到 Instant 不等于恢复一项因配额中断的 Codex 编程任务。</li>
+</ol>
+<h2 id="常见问题-faq">常见问题 FAQ</h2>
+<h3 id="qchatgpt-plus-的-codex-到底能用多少百万-token">Q：ChatGPT Plus 的 Codex 到底能用多少百万 Token？</h3>
+<p>官方没有公布固定 Token 总数。订阅用量按滚动短窗口与每周上限动态计算，且会因模型选择、推理深度、上下文长度和系统负载变化；想知道自己还能跑多久，以账号内 <code>Settings → Usage</code> 或 Codex <code>/status</code> 的实时读数为准。</p>
+<h3 id="q我在-chatgpt-网页里聊天会占用-codex-plus-的额度吗">Q：我在 ChatGPT 网页里聊天，会占用 Codex Plus 的额度吗？</h3>
+<p>高阶推理对话、语音、生图等功能与 Codex 通常共用账号的订阅用量池，会互相影响剩余比例；但日常基础的 Instant 即时文字对话通常不消耗这部分上限，即使 Codex 撞墙也能继续查资料。具体划分以账号内「用量」页说明为准。</p>
+<h3 id="qcodex-额度用完后可以直接换成-api-key-继续跑吗">Q：Codex 额度用完后，可以直接换成 API Key 继续跑吗？</h3>
+<p>支持 API Key 的环境可使用独立的 API 计费。先在开发者平台查看授权组织、价格与用量，设置费用提醒；预算提醒不一定会自动停用。不要把密钥发给别人、写进代码库或放进截图。</p>
+<h3 id="q买-codex-额度包credits和充-openai-api-余额是一回事吗">Q：买 Codex 额度包（Credits）和充 OpenAI API 余额是一回事吗？</h3>
+<p>不是一回事。ChatGPT 账号内用于延续订阅任务的个人用量 credits 只服务于 ChatGPT / Codex 订阅体系，与 OpenAI API Platform 的开发者接口余额、以及 Apple / Google 商店余额相互独立，不能互相划转。</p>
+<h3 id="q同样是-plus为什么别人能跑一下午我半小时就提示限额">Q：同样是 Plus，为什么别人能跑一下午，我半小时就提示限额？</h3>
+<p>最常见的三个差别是：单个会话积累了过长历史记录、每次任务让 Codex 扫描了整个仓库大目录，或全程开着高推理档位反复重试。按正文「新开会话 + 指定文件 + 两次读数测法」跑一轮，通常就能定位出消耗大头。</p>
+<h3 id="qpro-100-比-plus-的-codex-额度多多少有没有-5-小时限制">Q：Pro 100 比 Plus 的 Codex 额度多多少，有没有 5 小时限制？</h3>
+<p>按 OpenAI 帮助中心口径，Pro 100 / 200 / 500 的 Work 与 Codex 内含用量逐档高于 Plus，且按周总量核算（没有这部分用量的 5 小时窗口上限）。具体剩余额度以账号内显示为准；第三方平台标注的倍数仅供参考，不是官方固定承诺，详述见 <a href="../codex/">Codex 充值指南</a>。</p>
+<h2 id="一句话总结">一句话总结</h2>
+<p>别再找并不存在的“Codex Plus 固定 Token 数字”：先把<strong>订阅用量、上下文窗口、API Key 计费</strong>分清，用 <code>/status</code> 或 <code>Settings → Usage</code> 做一次前后两次读数测算，再决定靠精简上下文省着用、临时补额度包还是到期升 Pro。</p>
+<p class="cta-wrap"><a class="cta" data-entry="article_end_codex" data-position="article_end" data-intent="codex" data-to="/codex" data-campaign="codex-tokens" href="https://okai66.com/codex?utm_source=imi0801-recharge-guide&amp;utm_medium=pages&amp;utm_campaign=codex-tokens&amp;utm_content=article_end_codex" target="_blank" rel="noopener">okai66.com/codex — 查看含 Codex 的 Plus / Pro 与额度包报价 →</a></p>
+<h2 id="相关页面">相关页面</h2>
+<ul>
+<li><a href="../codex/">Codex 充值：Plus 和 Pro 的额度差多少，用完怎么办</a></li>
+<li><a href="../pro-cost/">ChatGPT Pro 怎么买便宜？含税比价与 Pro 100 额度估算</a></li>
+<li><a href="../annual-cost/">GPT 会员一年多少钱？12 次月付与弹性预算对比</a></li>
+<li><a href="../price/">ChatGPT Plus / Pro 多少钱？2026 人民币价格表</a></li>
+<li><a href="../renew/">ChatGPT Plus 续费、到期、取消自动扣费</a></li>
+<li><a href="https://dsom-w.github.io/chatgpt-plus-pro-recharge/pro-100-200-500/" target="_blank" rel="noopener">ChatGPT Pro 100、Pro 200、Pro 500 区别</a></li>
+<li><a href="https://imi0801.github.io/chatgpt-plus-guide/chatgpt-plus-usage-limits/" target="_blank" rel="noopener">ChatGPT Plus 额度是多少？怎么刷新</a></li>
+</ul>
+<h2 id="资料来源">资料来源</h2>
+<ul>
+<li><a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan" target="_blank" rel="noopener">在 ChatGPT 套餐中使用 Codex（OpenAI）</a></li>
+<li><a href="https://learn.chatgpt.com/docs/developer-commands?surface=app" target="_blank" rel="noopener">查看 /status 的信息（官方命令说明）</a></li>
+<li><a href="https://chatgpt.com/pricing/" target="_blank" rel="noopener">ChatGPT 套餐和价格（OpenAI 官方定价页）</a></li>
+<li><a href="https://help.openai.com/zh-hans-cn/articles/6950777-what-is-chatgpt-plus" target="_blank" rel="noopener">什么是 ChatGPT Plus？（OpenAI 帮助中心）</a></li>
+<li><a href="https://help.openai.com/zh-hans-cn/articles/9793128-about-chatgpt-pro-tiers" target="_blank" rel="noopener">关于 ChatGPT Pro 套餐档位（OpenAI 帮助中心）</a></li>
+<li><a href="https://openai.com/api/pricing/" target="_blank" rel="noopener">OpenAI API 定价页</a></li>
+<li><a data-entry="sources_reference" data-position="sources" data-intent="reference" data-to="/codex" data-campaign="codex-tokens" href="https://okai66.com/codex?utm_source=imi0801-recharge-guide&amp;utm_medium=pages&amp;utm_campaign=codex-tokens&amp;utm_content=sources_reference" target="_blank" rel="noopener">OKAI66 Codex 与套餐说明</a>（第三方商家参考，非官方来源）</li>
+</ul>
+<h2 id="关于本文">关于本文</h2>
+<ul>
+<li>本文作者与 <a data-entry="disclosure_reference" data-position="disclosure" data-intent="reference" data-to="/" data-campaign="codex-tokens" href="https://okai66.com/?utm_source=imi0801-recharge-guide&amp;utm_medium=pages&amp;utm_campaign=codex-tokens&amp;utm_content=disclosure_reference" target="_blank" rel="noopener">OKAI66</a> 存在商业关系，该平台提供 ChatGPT / Claude 订阅与 Codex 额度的付费充值服务，请结合自身情况自行判断。</li>
+<li>OKAI66 为独立第三方服务平台，与 OpenAI、Anthropic 无隶属关系。Codex、ChatGPT 等名称归其各自权利方所有，额度计算与重置规则请以 OpenAI 官方文档和账号内实际显示为准。</li>
+<li>内容按 CC BY-NC-SA 4.0 许可，转载请注明出处。</li>
+</ul>
+</article>
+<footer class="site-foot">
+  本页由仓库里的 Markdown 自动生成（<a href="https://github.com/imi0801/chatgpt-plus-recharge-guide" target="_blank" rel="noopener">查看源码</a>）；内容按 CC BY-NC-SA 4.0 许可。发现价格或流程变化，欢迎提 Issue 或 PR。
+</footer>
+</main>
+<div class="sticky" id="sticky" role="complementary">
+  <div class="sticky-in">
+    <div class="sticky-text">额度不够用？支付宝 / 微信开通 Plus / Pro 或加购 Codex 额度包</div>
+    <a class="cta" data-sticky data-entry="sticky_codex" data-position="sticky" data-intent="codex" data-to="/codex" data-campaign="codex-tokens" href="https://okai66.com/codex?utm_source=imi0801-recharge-guide&amp;utm_medium=pages&amp;utm_campaign=codex-tokens&amp;utm_content=sticky_codex" target="_blank" rel="noopener">去开通 →</a>
+    <button class="sticky-x" type="button" aria-label="关闭" onclick="document.body.classList.add('no-sticky');try{sessionStorage.setItem('hideCta','1')}catch(e){}">×</button>
+  </div>
+</div>
+<script>try{if(sessionStorage.getItem('hideCta')==='1')document.body.classList.add('no-sticky')}catch(e){}</script>
+</body>
+</html>

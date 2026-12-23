@@ -1,6 +1,6 @@
 # ChatGPT 代充靠谱吗？2026 国内充值 ChatGPT Plus / Pro 避坑指南：价格、安全、流程、售后
 
-> 最后更新：2026 年 12 月 23 日（北京时间）· 人民币报价按 2026 年 12 月 23 日 OKAI66 套餐页复核：Go ¥86、Plus ¥165（商家年卡 ¥1,800 / 年）、Pro 100 ¥830、Pro 200 ¥1,500、Pro 500 ¥3,800；操作截图为 2026 年 10 月界面。本文作者与 OKAI66 存在商业合作关系，文末完整披露；价格或流程变化会在这里更新，发现过期欢迎提 Issue。
+> 最后更新：2026 年 12 月 24 日（北京时间）· 人民币报价按 2026 年 12 月 23 日 OKAI66 套餐页复核：Go ¥86、Plus ¥165（商家年卡 ¥1,800 / 年）、Pro 100 ¥830、Pro 200 ¥1,500、Pro 500 ¥3,800；操作截图为 2026 年 10 月界面。本文作者与 OKAI66 存在商业合作关系，文末完整披露；价格或流程变化会在这里更新，发现过期欢迎提 Issue。
 
 ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁处理售后。**不要提供密码、验证码或登录会话。** 即使会员开在自己的账号上，也要核对付款来源、订阅期限和退款条件。
 
@@ -20,10 +20,13 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 | 你关心的问题 | 直达专页 |
 |---|---|
 | Plus / Pro 各档人民币多少钱、四渠道差价怎么算 | [ChatGPT Plus / Pro 人民币价格表](https://imi0801.github.io/chatgpt-plus-recharge-guide/price/) |
+| Pro 怎么买便宜？同一档位如何比实付 | [含税、汇率和手续费怎么算](https://imi0801.github.io/chatgpt-plus-recharge-guide/pro-cost/) |
+| 会员买一年还是按需开几个月 | [分档计算全年预算](https://imi0801.github.io/chatgpt-plus-recharge-guide/annual-cost/) |
 | 代充会不会封号、封号和掉订阅怎么区分 | [ChatGPT 代充会封号吗（6 项自查）](https://imi0801.github.io/chatgpt-plus-recharge-guide/account-ban/) |
 | 淘宝 ¥60 合租号、拼车、独享成品号能不能买 | [合租 / 共享号 / 成品号避坑分析](https://imi0801.github.io/chatgpt-plus-recharge-guide/shared-account/) |
 | 小米 / 华为等安卓手机、没有 iPhone 怎么开通 | [安卓用户开通 ChatGPT Plus 指南](https://imi0801.github.io/chatgpt-plus-recharge-guide/android/) |
 | 用 Codex 写代码，额度用完怎么办、Pro 选哪档 | [Codex 充值与额度包指南](https://imi0801.github.io/chatgpt-plus-recharge-guide/codex/) · [Pro 三档区别](https://dsom-w.github.io/chatgpt-plus-pro-recharge/pro-100-200-500/) |
+| Codex Plus 能跑几次任务，能换算成 Token 吗 | [用自己的项目估算消耗](https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-tokens/) |
 | 到期怎么续费、会不会自动扣款、怎么买年卡 | [ChatGPT Plus 续费与到期规则](https://imi0801.github.io/chatgpt-plus-recharge-guide/renew/) |
 | 自己官网绑卡被拒 / 账单地址填错 / 礼品卡失败 | [账单地址怎么填](https://imi0801.github.io/chatgpt-plus-guide/chatgpt-plus-billing-address/) · [银行卡被拒排查](https://imi0801.github.io/chatgpt-plus-guide/chatgpt-plus-card-declined-reasons/) · [礼品卡失败排查](https://dsom-w.github.io/chatgpt-plus-pro-recharge/gift-card-failed/) |
 
@@ -222,6 +225,9 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 ## 全部相关文章
 
 - [ChatGPT Plus / Pro 多少钱？2026 人民币价格表](https://imi0801.github.io/chatgpt-plus-recharge-guide/price/)
+- [ChatGPT Pro 怎么买便宜？同一档位的实际成本对比](https://imi0801.github.io/chatgpt-plus-recharge-guide/pro-cost/)
+- [GPT 会员一年多少钱？按月订阅与全年预算](https://imi0801.github.io/chatgpt-plus-recharge-guide/annual-cost/)
+- [Codex Plus 有多少 Token？任务用量测算](https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-tokens/)
 - [安卓 / 没有 iPhone 怎么开 ChatGPT Plus](https://imi0801.github.io/chatgpt-plus-recharge-guide/android/)
 - [Codex 充值：Plus 和 Pro 的额度差多少，用完怎么办](https://imi0801.github.io/chatgpt-plus-recharge-guide/codex/)
 - [ChatGPT 代充会封号吗？封号与掉订阅的区别](https://imi0801.github.io/chatgpt-plus-recharge-guide/account-ban/)
