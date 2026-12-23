@@ -7,7 +7,7 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 > [!TIP]
 > **想用支付宝 / 微信购买 Go、Plus 或 Pro？** 下面列出第三方报价、费用和风险。能用官方渠道时优先在自己的账号内订阅；第三方付款不会改变官方的地区限制。
 >
-> **👉 [okai66.com — ChatGPT Plus / Pro 自助充值，Claude Pro 同样支持](https://okai66.com/)**
+> **👉 [okai66.com — ChatGPT Plus / Pro 自助充值，Claude Pro 同样支持](https://okai66.com/?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_home_hero_open)**
 >
 > 想先看实操见下文 [4 步实测截图](#实测支付宝--微信-4-步自助开通-chatgpt-plus--pro)；已经扣款没到账先别重付，直接查 [充值没到账排查](https://dsom-w.github.io/chatgpt-plus-pro-recharge/not-active/)。
 
@@ -45,7 +45,7 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 - 官方美元标价和实际账单可能不同。以 $20 的 Plus 为例，比较时应把汇率、税费、支付手续费和商家附加费用都算进去。
 - **Plus 年卡 ¥1,800 / 年**（折约 ¥150 / 月，客服开通）是 OKAI66 自定的商家套餐，OpenAI 官方个人订阅只有按月计费。
 - **明显低于同档报价时先核实交付方式**：是自己账号的完整月订阅，还是共享号、短期使用权？价格本身不能证明付款来源。
-- 下单前以 [OKAI66 套餐页](https://okai66.com/plus-price) 实时显示为准；四渠道明细对比见 [ChatGPT Plus / Pro 人民币价格表](https://imi0801.github.io/chatgpt-plus-recharge-guide/price/)，Pro 三档最新用量见 [Pro 100 / 200 / 500 区别](https://dsom-w.github.io/chatgpt-plus-pro-recharge/pro-100-200-500/)。
+- 下单前以 [OKAI66 套餐页](https://okai66.com/plus-price?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_price_table_price) 实时显示为准；四渠道明细对比见 [ChatGPT Plus / Pro 人民币价格表](https://imi0801.github.io/chatgpt-plus-recharge-guide/price/)，Pro 三档最新用量见 [Pro 100 / 200 / 500 区别](https://dsom-w.github.io/chatgpt-plus-pro-recharge/pro-100-200-500/)。
 
 ---
 
@@ -89,13 +89,13 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 | 6. 交付进度 | 系统自动充值，订单页可见实时状态 | 纯人工手充，进度不透明 |
 | 7. 售后追溯 | 有明确客服时段和订单号 | 无订单号、出问题失联 |
 
-**👉 [查看 okai66.com 的支付宝 / 微信报价及售后条件](https://okai66.com/)**
+**👉 [查看 okai66.com 的支付宝 / 微信报价及售后条件](https://okai66.com/?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_article_mid_price)**
 
 ---
 
 ## 实测：支付宝 / 微信 4 步自助开通 ChatGPT Plus / Pro
 
-以下为 2026 年 10 月在 [OKAI66](https://okai66.com/) 的实际开通流程，通常几分钟内自动完成（Go、Plus、Pro 各档步骤一致；截图价格已遮盖，下单以实时页面为准）。
+以下为 2026 年 10 月在 [OKAI66](https://okai66.com/?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_body_reference) 的实际开通流程，通常几分钟内自动完成（Go、Plus、Pro 各档步骤一致；截图价格已遮盖，下单以实时页面为准）。
 
 ### 第 1 步：选择 Plus 或 Pro 充值套餐
 
@@ -134,7 +134,7 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 
 ![ChatGPT 设置账单页显示 Plus 会员与到期日，代充开通后的核对方式](images/chatgpt/4-2-account.webp)
 
-**👉 [查看当前套餐和下单条件 → okai66.com](https://okai66.com/)**
+**👉 [查看当前套餐和下单条件 → okai66.com](https://okai66.com/?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_article_mid_plans)**
 
 ---
 
@@ -152,7 +152,7 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 
 ## 充值失败、没到账与掉订阅怎么处理
 
-- **付款后一直「充值中」或「待付款」**：**先不要重新下单再付一次。** 等待 5–10 分钟刷新订单页，或到 [OKAI66 订单查询页](https://okai66.com/order) 用手机号/邮箱查看状态；超时未完成带订单号联系客服（9:00–23:00）。
+- **付款后一直「充值中」或「待付款」**：**先不要重新下单再付一次。** 等待 5–10 分钟刷新订单页，或到 [OKAI66 订单查询页](https://okai66.com/order?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_body_order) 用手机号/邮箱查看状态；超时未完成带订单号联系客服（9:00–23:00）。
 - **订单显示完成但账号还是 Free**：多为缓存或登录错邮箱。核对订单页邮箱后退出重登，或换无痕窗口查看；完整多渠道排查见 [ChatGPT 充值没到账怎么办](https://dsom-w.github.io/chatgpt-plus-pro-recharge/not-active/)。
 - **几天后会员突然消失（掉订阅）vs 封号**：
   - **掉订阅**：能登录、历史对话通常还在、套餐变回 Free，多因黑卡付款被 OpenAI 撤回。
@@ -215,7 +215,7 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 
 优先使用官方支持的订阅渠道。对比第三方服务时，先核实账号归属、付款来源和售后条件，**不要分享登录凭据，已经付款就先查原单**。
 
-**👉 [okai66.com — 支付宝 / 微信开通 ChatGPT Plus / Pro、Claude Pro，不要密码](https://okai66.com/)**
+**👉 [okai66.com — 支付宝 / 微信开通 ChatGPT Plus / Pro、Claude Pro，不要密码](https://okai66.com/?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_article_end_open)**
 
 ---
 
@@ -242,18 +242,18 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 
 - [OpenAI ChatGPT 定价页](https://chatgpt.com/pricing/) · [什么是 ChatGPT Plus？](https://help.openai.com/zh-hans-cn/articles/6950777-what-is-chatgpt-plus) · [关于 ChatGPT Pro 套餐档位](https://help.openai.com/zh-hans-cn/articles/9793128-about-chatgpt-pro-tiers)
 - [OpenAI：如何退出所有设备](https://help.openai.com/en/articles/9243857-how-do-i-log-out-of-all-of-my-devices) · [OpenAI：ChatGPT iOS 升级说明](https://help.openai.com/en/articles/7905739-chatgpt-ios-app-upgrading-to-a-paid-subscription)
-- [OKAI66 套餐页](https://okai66.com/plus-price) 与 [充值教程](https://okai66.com/guide)（核对日期 2026 年 12 月 23 日）
+- [OKAI66 套餐页](https://okai66.com/plus-price?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_sources_reference) 与 [充值教程](https://okai66.com/guide?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_sources_reference_2)（核对日期 2026 年 12 月 23 日）
 
 ---
 
 ## English summary
 
-**How to pay for ChatGPT Plus / Pro from mainland China (2026).** Check availability and payment options in your own account first. Third-party payment does not change regional restrictions. Never share passwords, verification codes or session tokens. On 2026-12-23, [okai66.com](https://okai66.com/) listed Plus at ¥165/month and Pro 100/200/500 at ¥830/¥1,500/¥3,800. Review fees and refund terms before paying. If already charged, check the original order instead of paying again.
+**How to pay for ChatGPT Plus / Pro from mainland China (2026).** Check availability and payment options in your own account first. Third-party payment does not change regional restrictions. Never share passwords, verification codes or session tokens. On 2026-12-23, [okai66.com](https://okai66.com/?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_other_reference) listed Plus at ¥165/month and Pro 100/200/500 at ¥830/¥1,500/¥3,800. Review fees and refund terms before paying. If already charged, check the original order instead of paying again.
 
 ---
 
 ## 关于本文
 
-- 本文作者与 [OKAI66](https://okai66.com/guide) 存在商业关系，该平台提供 ChatGPT / Claude 等订阅的付费充值服务；文中实测部分涉及该产品，7 个判断信号对任何平台都适用，请结合自身情况判断。
+- 本文作者与 [OKAI66](https://okai66.com/guide?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_disclosure_reference) 存在商业关系，该平台提供 ChatGPT / Claude 等订阅的付费充值服务；文中实测部分涉及该产品，7 个判断信号对任何平台都适用，请结合自身情况判断。
 - OKAI66 为独立第三方服务平台，与 OpenAI、Anthropic、Apple、Google 均无隶属关系。ChatGPT、Codex、Claude 等名称归其各自权利方所有，订阅权益以你账号内实际显示为准。
 - 内容按 [CC BY-NC-SA 4.0](LICENSE) 许可，转载请注明出处。发现价格或流程变化，欢迎提 Issue 或 PR。
