@@ -29,6 +29,8 @@ cta_url: https://okai66.com/
 
 结论：iPhone 用户多一条「礼品卡自助」的路，安卓用户没有；两端账单归属差异见 [ChatGPT Plus 手机 App 订阅和网页订阅的区别](https://imi0801.github.io/chatgpt-plus-guide/chatgpt-plus-mobile-app-vs-web/)。
 
+安卓 App 里找不到 Pro，或点升级后跳到了浏览器？先看[怎么区分 Google Play 和网页结算](https://imi0801.github.io/chatgpt-subscription-guide-zh/guides/google-play-pro.html)，再查对应平台的订阅记录，别在两边各买一次。
+
 ## 没有 iPhone 开通 ChatGPT 安卓会员的三个选项
 
 ### 选项 1：Google Play 礼品卡内购（不推荐）

@@ -29,6 +29,8 @@ ChatGPT Plus 续费规则看开通渠道：**官网和手机商店订阅到期�
 
 代充用户看到「套餐已取消，将不再续订」不用慌，**这是正常状态**，意思只是「不会自动扣款」，Plus 会用到到期日。
 
+如果是网页或应用商店订阅，离续费日还有一天就收到扣款提醒，或第二个月比首月贵，可以用[提前扣款与首期优惠对照表](https://dsom-w.github.io/chatgpt-membership-handbook/handbook/early-renewal.html)核对入账状态、优惠截止日和两笔费用各自对应的月份。
+
 ## ChatGPT 取消自动续费与取消订阅步骤（官网 / iPhone）
 
 在官网操作 ChatGPT 取消订阅只需三步：

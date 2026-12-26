@@ -66,7 +66,7 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 
 ### 什么情况下不该用代充（按自身条件选渠道）
 
-代充适合「没有海外卡」的国内用户，但不是所有人的最优解：
+如果打算自己订阅，可以先按 [ChatGPT 订阅指南](https://imi0801.github.io/chatgpt-subscription-guide-zh/) 核对网页和手机上有哪些套餐、能用哪种付款方式，再比较第三方报价。
 
 - **有海外发行的 Visa / Master 卡且账单地址可核对**：直接去官网订阅（约 ¥136–150），支持自动续费；自己绑卡被拒先查 [ChatGPT 银行卡被拒绝](https://imi0801.github.io/chatgpt-plus-guide/chatgpt-plus-card-declined-reasons/) 与 [账单地址怎么填](https://imi0801.github.io/chatgpt-plus-guide/chatgpt-plus-billing-address/)。
 - **有 iPhone、只开 Plus、愿意维护美区 Apple ID**：可用正规美区礼品卡走 App Store 内购（不含税约 ¥135–145，非免税州另加销售税）；遇兑换或内购报错见 [苹果礼品卡充 ChatGPT 失败](https://dsom-w.github.io/chatgpt-plus-pro-recharge/gift-card-failed/)。
@@ -136,6 +136,8 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 回到 ChatGPT 刷新（没变化就退出重登），在「设置 → 账单」核对已显示对应套餐与到期日。页面显示「套餐已取消，将不再续订」属于正常现象，代表到期不自动扣费。
 
 ![ChatGPT 设置账单页显示 Plus 会员与到期日，代充开通后的核对方式](images/chatgpt/4-2-account.webp)
+
+可以复制 [会员首月手册](https://dsom-w.github.io/chatgpt-membership-handbook/) 里的备忘卡，记下收款方、到期日和凭证保存位置。以后查单时，就知道该回哪个平台。
 
 **👉 [查看当前套餐和下单条件 → okai66.com](https://okai66.com/?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_article_mid_plans)**
 
