@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codex 点数怎么充值？余额查询、自动加购和扣点核对</title>
+<meta name="description" content="从 ChatGPT 用量和 Codex 的 Usage &amp; Billing 查剩余点数，按一次任务的前后读数对账。分清自动使用已有点数、自动补购和手动加购，找出充值后余额仍不对的原因。">
+<meta name="keywords" content="Codex 点数购买, Codex 余额查询, Codex credits, Codex 自动充值, Codex 额度用完了怎么办">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="imi0801">
+<meta name="applicable-device" content="pc,mobile">
+<meta http-equiv="Cache-Control" content="no-transform">
+<link rel="canonical" href="https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-credits/">
+<link rel="alternate" hreflang="zh-CN" href="https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-credits/">
+<link rel="alternate" hreflang="x-default" href="https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-credits/">
+<link rel="sitemap" type="application/xml" href="../sitemap.xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="ChatGPT 充值避坑指南">
+<meta property="og:title" content="Codex 点数怎么充值？余额查询、自动加购和扣点核对">
+<meta property="og:description" content="从 ChatGPT 用量和 Codex 的 Usage &amp; Billing 查剩余点数，按一次任务的前后读数对账。分清自动使用已有点数、自动补购和手动加购，找出充值后余额仍不对的原因。">
+<meta property="og:url" content="https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-credits/">
+<meta property="og:image" content="https://imi0801.github.io/chatgpt-plus-recharge-guide/images/chatgpt/1-1-plans.webp">
+<meta property="article:modified_time" content="2026-12-27">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Codex 点数怎么充值？余额查询、自动加购和扣点核对">
+<meta name="twitter:description" content="从 ChatGPT 用量和 Codex 的 Usage &amp; Billing 查剩余点数，按一次任务的前后读数对账。分清自动使用已有点数、自动补购和手动加购，找出充值后余额仍不对的原因。">
+<meta name="twitter:image" content="https://imi0801.github.io/chatgpt-plus-recharge-guide/images/chatgpt/1-1-plans.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%BE%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Codex 点数怎么充值？先查余额，再决定要不要开自动加购",
+  "description": "从 ChatGPT 用量和 Codex 的 Usage & Billing 查剩余点数，按一次任务的前后读数对账。分清自动使用已有点数、自动补购和手动加购，找出充值后余额仍不对的原因。",
+  "inLanguage": "zh-CN",
+  "image": "https://imi0801.github.io/chatgpt-plus-recharge-guide/images/chatgpt/1-1-plans.webp",
+  "datePublished": "2026-12-27",
+  "dateModified": "2026-12-27",
+  "author": {
+   "@type": "Person",
+   "name": "imi0801",
+   "url": "https://github.com/imi0801"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "ChatGPT 充值避坑指南",
+   "url": "https://imi0801.github.io/chatgpt-plus-recharge-guide/"
+  },
+  "mainEntityOfPage": "https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-credits/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Codex 充值后 5 小时用量还是 0，失败了吗？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "不能只看百分比。加购的是点数，不一定重置内含用量窗口。先在同一工作区核对点数余额、购买历史和实际任务是否可继续。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "100 点能换多少 Token？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "没有跨模型通用的兑换比。输入、缓存输入、输出和模型设置都可能影响用量。可用同类任务前后两次读数估自己的工作量。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "点数、升级 Pro 和等重置，怎么选？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "临时赶一次交付，先估这次需要补的点数费用。连续几个周期都在加购，再把每月点数实付合计与同周期的升档成本对比。能等重置就没有这笔增量支出。"
+    }
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "代充靠谱吗（总览）",
+    "item": "https://imi0801.github.io/chatgpt-plus-recharge-guide/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Codex 点数",
+    "item": "https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-credits/"
+   }
+  ]
+ }
+]</script>
+<style>
+:root{--bg:#fff;--fg:#1f2328;--muted:#59636e;--border:#d1d9e0;--link:#0969da;--code:#f6f8fa;--tip:#1a7f37;--tipbg:#f0fff4;--warn:#9a6700;--warnbg:#fff8c5;--quote:#656d76;--accent:#4f46e5;--accent-fg:#fff;--bar:#111827;--bar-fg:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--muted:#9198a1;--border:#30363d;--link:#4493f8;--code:#161b22;--tip:#3fb950;--tipbg:#12261e;--warn:#d29922;--warnbg:#272115;--quote:#9198a1;--accent:#6366f1;--bar:#161b22}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:56px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;word-break:break-word;padding-bottom:84px}
+main{max-width:860px;margin:0 auto;padding:16px 16px 48px}
+h1{font-size:1.65em;line-height:1.3;margin:.5em 0 .6em}
+h2{font-size:1.38em;margin:2em 0 .6em;padding-bottom:.3em;border-bottom:1px solid var(--border)}
+h3{font-size:1.15em;margin:1.6em 0 .5em}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+p{margin:.8em 0}
+hr{border:0;border-top:1px solid var(--border);margin:2em 0}
+blockquote{margin:1em 0;padding:.2em 1em;border-left:4px solid var(--border);color:var(--quote)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;background:var(--code);padding:.15em .4em;border-radius:4px}
+pre{background:var(--code);padding:12px;border-radius:6px;overflow:auto}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;border:1px solid var(--border);border-radius:6px;display:block;margin:.6em 0}
+.table-wrap{overflow-x:auto;margin:1em 0;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;min-width:100%;font-size:.93em}
+th,td{border:1px solid var(--border);padding:7px 11px;text-align:left;vertical-align:top}
+th{background:var(--code);font-weight:600}
+ul,ol{padding-left:1.6em}li{margin:.25em 0}
+.site-nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--border);margin:0 -16px 8px;padding:0 16px;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+.site-nav a{display:inline-block;padding:12px 10px;font-size:.92em;color:var(--muted);border-bottom:2px solid transparent}
+.site-nav a[aria-current]{color:var(--fg);font-weight:600;border-bottom-color:var(--accent)}
+.site-head{font-size:.86em;color:var(--muted);margin:10px 0 0}
+.site-head a{color:var(--muted)}
+.alert{margin:1.2em 0;padding:1em 1.1em;border:1px solid var(--tip);border-left-width:5px;background:var(--tipbg);border-radius:8px}
+.alert .alert-title{margin:0 0 .3em;font-weight:700;color:var(--tip)}
+.alert.warning,.alert.caution,.alert.important{border-color:var(--warn);background:var(--warnbg)}
+.alert.warning .alert-title,.alert.caution .alert-title,.alert.important .alert-title{color:var(--warn)}
+.alert p{margin:.45em 0}
+.cta-wrap{margin:1.2em 0}
+.cta{display:inline-block;background:var(--accent);color:var(--accent-fg)!important;padding:12px 20px;border-radius:10px;font-weight:700;line-height:1.35;box-shadow:0 2px 8px rgba(79,70,229,.3);transition:transform .08s,filter .15s}
+.cta:hover{text-decoration:none;filter:brightness(1.08);transform:translateY(-1px)}
+.alert .cta{display:block;text-align:center;font-size:1.05em;margin:.6em 0}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--bar);color:var(--bar-fg);padding:10px 14px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.18)}
+.sticky-in{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.sticky-text{flex:1;font-size:.92em;line-height:1.35;min-width:0}
+.sticky .cta{padding:10px 16px;font-size:.95em;white-space:nowrap;box-shadow:none}
+.sticky-x{background:none;border:0;color:var(--bar-fg);opacity:.7;font-size:20px;line-height:1;padding:4px 6px;cursor:pointer}
+.sticky-x:hover{opacity:1}
+body.no-sticky{padding-bottom:24px}body.no-sticky .sticky{display:none}
+@media (max-width:520px){.sticky-text{font-size:.84em}.sticky .cta{padding:9px 12px;font-size:.9em}}
+.site-foot{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);font-size:.88em;color:var(--muted)}
+</style>
+<script defer src="../tracking.js"></script>
+<script defer src="https://abc.okai66.com/script.js" data-website-id="0e83a794-19dc-41da-a562-d7f9cabfa6ac" data-domains="imi0801.github.io" data-before-send="cleanGuideEvent" data-exclude-search="true" data-exclude-hash="true"></script>
+</head>
+<body data-repo="04" data-page="codex-credits" data-from="/chatgpt-plus-recharge-guide/codex-credits/">
+<main>
+<nav class="site-nav" aria-label="站内导航"><a href="../">代充靠谱吗（总览）</a><a href="../price/">人民币价格表</a><a href="../recharge-compare/">充值比价</a><a href="../pro-cost/">Pro 怎么买便宜</a><a href="../annual-cost/">一年多少钱</a><a href="../android/">安卓用户开通</a><a href="../codex/">Codex 额度与充值</a><a href="../codex-tokens/">Codex Token 测算</a><a href="../codex-credits/" aria-current="page">Codex 点数</a><a href="../account-ban/">代充会封号吗</a><a href="../shared-account/">合租共享号靠谱吗</a><a href="../renew/">续费与到期</a></nav>
+<p class="site-head"><a href="../">ChatGPT 充值避坑指南</a> · <a href="https://github.com/imi0801/chatgpt-plus-recharge-guide" target="_blank" rel="noopener">GitHub 仓库</a> · <time datetime="2026-12-27">更新于 2026-12-27</time></p>
+<article>
+<h1>Codex 点数怎么充值？先查余额，再决定要不要开自动加购</h1>
+<blockquote>
+<p>最后更新：2026 年 12 月 27 日。这里讨论用 ChatGPT 账号登录 Codex 后的用量点数，不是 API Key 的预付费。</p>
+</blockquote>
+<p><strong>打开 ChatGPT 的「设置 → 用量」，或 Codex 应用的 Usage &amp; Billing，查看剩余内含用量、重置时间和 credits 余额。</strong> 如果一小时后就重置、任务也不赶，等一等可能一分钱都不用花。需要马上继续时，再看当前账号是否有购买点数的选项。</p>
+<p class="cta-wrap"><a class="cta" data-entry="article_top_codex" data-position="article_top" data-intent="codex" data-to="/codex-credits" data-campaign="codex-credits" href="https://okai66.com/codex-credits?utm_source=imi0801-recharge-guide&amp;utm_medium=pages&amp;utm_campaign=codex-credits&amp;utm_content=article_top_codex" target="_blank" rel="noopener sponsored">OKAI66｜核对第三方 Codex 点数规格和费用 →</a></p>
+<p>这是商业合作入口，不是 OpenAI 的用量页。已经付款的人请先看原订单和账号读数；不要把 API Key、Session 或登录验证码发给任何人。</p>
+<h2 id="看见哪一行才知道钱该花在哪里">看见哪一行，才知道钱该花在哪里？</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>所在位置</th>
+<th>能确认什么</th>
+<th>下一步</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>用量窗口和 Reset 时间</td>
+<td>套餐内含用量何时恢复</td>
+<td>能等就等；换个更短的任务前也先看余量</td>
+</tr>
+<tr>
+<td>Usage 里的 credits</td>
+<td>当前账号或工作区可用的额外点数</td>
+<td>有余额先查扣点记录，不急着再买</td>
+</tr>
+<tr>
+<td>Billing 里的美元 Balance</td>
+<td>可用于符合条件购买的资金</td>
+<td>不等于已经买到了点数</td>
+</tr>
+<tr>
+<td>API 组织的 Billing</td>
+<td>通过 API Key 调用的开发者账单</td>
+<td>核对组织和项目，不按个人 Codex 用量处理</td>
+</tr>
+</tbody>
+</table></div>
+<p>如果你在 Business 工作区，余额来自工作区点数池，还受个人消费限制影响。工作区有点数、自己却无法继续，先请管理员查限额，给个人账号加购不解决这个问题。</p>
+<h2 id="手动购买前后各留一次读数">手动购买前后，各留一次读数</h2>
+<ol>
+<li><strong>买前</strong>：在正确的个人账号下记下时间、点数余额、重置时间。暂停其他并发任务，看看有没有负余额。</li>
+<li><strong>结账</strong>：如果界面提供购买选项，核对点数数量、实际扣款币种和金额，确认是单次购买还是开启自动补购。没有入口时不要从别人的截图推断自己也能买。</li>
+<li><strong>买后</strong>：回到同一用量页，按购买记录与任务记录核算余额。不要只盯着套餐剩余百分比，它可能完全不变。</li>
+</ol>
+<p>例如，开始时还有 18 点，一次买入 100 点，随后任务支出 26 点，期末应为 <strong>18 + 100 − 26 = 92 点</strong>。若任务还在并发运行，等记录完整后再比。若起始余额是 −8 点，买入 100 点、没有新消耗，结果同样是 92 点。两种情况都不代表商家少交了 8 点。</p>
+<h2 id="为什么关了自动充值codex-还在扣点">为什么关了自动充值，Codex 还在扣点？</h2>
+<p><strong>自动使用余额与自动花钱购买是两个动作。</strong> 达到内含上限后继续执行符合条件的任务，Codex 可能使用你已经买过的点数。关掉自动加购只阻止自动买新点数，不会冻结现有点数。想暂停消耗，还要检查是否有进行中的任务。</p>
+<p>若开启自动补购，注意区分“低于多少触发”和“补到多少”。假设触发线 50 点、目标 200 点、当前 35 点，理论缺口是 165 点，不是再加 200 点。实际购买受账户选项和月度限制影响。<strong>开启时就低于触发线，可能马上产生一笔新购买。</strong> 单次手动购买也不要当成受自动加购上限保护。</p>
+<h2 id="常见问题-faq">常见问题 FAQ</h2>
+<h3 id="qcodex-充值后-5-小时用量还是-0失败了吗">Q：Codex 充值后 5 小时用量还是 0，失败了吗？</h3>
+<p>不能只看百分比。加购的是点数，不一定重置内含用量窗口。先在同一工作区核对点数余额、购买历史和实际任务是否可继续。</p>
+<h3 id="q100-点能换多少-token">Q：100 点能换多少 Token？</h3>
+<p>没有跨模型通用的兑换比。输入、缓存输入、输出和模型设置都可能影响用量。可用<a href="../codex-tokens/">同类任务前后两次读数</a>估自己的工作量。</p>
+<h3 id="q点数升级-pro-和等重置怎么选">Q：点数、升级 Pro 和等重置，怎么选？</h3>
+<p>临时赶一次交付，先估这次需要补的点数费用。连续几个周期都在加购，再把每月点数实付合计与同周期的<a href="../pro-cost/">升档成本</a>对比。能等重置就没有这笔增量支出。</p>
+<h2 id="资料来源">资料来源</h2>
+<p><a href="https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business" target="_blank" rel="noopener">OpenAI：点数计费、手动购买与自动补购</a> · <a href="https://help.openai.com/en/articles/20001508-using-your-chatgpt-balance" target="_blank" rel="noopener">ChatGPT 资金余额</a> · <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan" target="_blank" rel="noopener">Codex 与 ChatGPT 套餐</a>。演算数字仅用于说明，商家服务不能改变产品资格或地区限制。</p>
+</article>
+<footer class="site-foot">
+  本页由仓库里的 Markdown 自动生成（<a href="https://github.com/imi0801/chatgpt-plus-recharge-guide" target="_blank" rel="noopener">查看源码</a>）；内容按 CC BY-NC-SA 4.0 许可。发现价格或流程变化，欢迎提 Issue 或 PR。
+</footer>
+</main>
+<div class="sticky" id="sticky" role="complementary">
+  <div class="sticky-in">
+    <div class="sticky-text">OKAI66 · 查看第三方 Codex 点数说明</div>
+    <a class="cta" data-sticky data-entry="sticky_codex" data-position="sticky" data-intent="codex" data-to="/codex-credits" data-campaign="codex-credits" href="https://okai66.com/codex-credits?utm_source=imi0801-recharge-guide&amp;utm_medium=pages&amp;utm_campaign=codex-credits&amp;utm_content=sticky_codex" target="_blank" rel="noopener sponsored">看点数 →</a>
+    <button class="sticky-x" type="button" aria-label="关闭" onclick="document.body.classList.add('no-sticky');try{sessionStorage.setItem('hideCta','1')}catch(e){}">×</button>
+  </div>
+</div>
+<script>try{if(sessionStorage.getItem('hideCta')==='1')document.body.classList.add('no-sticky')}catch(e){}</script>
+</body>
+</html>

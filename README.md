@@ -14,6 +14,8 @@
 
 **未充成功、开通后掉订阅、买家主动取消是三件事**，上表只对照第一种。下单前把最终金额、交付周期和售后条款保存好，不要把账号凭证发给客服。
 
+**看到的是首月折扣价？** 下面的工具只比单月。跨月请用[充值比价计算器](https://imi0801.github.io/chatgpt-plus-recharge-guide/recharge-compare/)，把第 2 期恢复原价算进去。已有订阅、只想继续跑任务，先查 [Codex 点数和自动补购](https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-credits/)。
+
 <!-- page-tool -->
 
 > [!TIP]

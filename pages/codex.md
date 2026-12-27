@@ -10,7 +10,7 @@ cta_url: https://okai66.com/codex
 
 # Codex 充值 / 代充 2026：Plus 和 Pro 的 Codex 额度差多少、用完怎么办、国内怎么付
 
-> 最后更新：2026 年 12 月 24 日 · 本页讲 Codex 相关的套餐、额度和付款。代充安不安全见 [总览页](../)，各套餐价格见 [价格表](../price/)。
+> 最后更新：2026 年 12 月 27 日 · 本页讲 Codex 相关的套餐、额度和付款。代充安不安全见 [总览页](../)，各套餐价格见 [价格表](../price/)。
 
 Codex 充值不用单买，**2026 年开通 Plus 或 Pro 即自动包含 Codex**，可在终端、编辑器和桌面端使用。云端任务及额外额度的购买资格还要看账号和工作空间设置。
 
@@ -63,6 +63,8 @@ Codex 不是单独卖的产品，**开通 Plus 或 Pro 就自动包含**；整�
 
 桌面端 Codex 的本地对话和项目记录存在本机，同一台电脑、同一个系统用户换账号登录后仍能打开原来的记录；但云端聊天、Projects、会员和额度跟账号走，不会迁移，规则见 [换账号或换邮箱后 ChatGPT Plus 还在吗](https://imi0801.github.io/chatgpt-plus-guide/chatgpt-plus-change-account/)。所以**不要为了额度频繁换号**，升档比换号划算。
 
+**已经买过点数？** 先核对账号里的内含用量、点数和任务明细。关闭自动加购不等于停止使用已有点数，详见 [Codex 余额查询与扣点算例](https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-credits/)。
+
 ## 常见问题 FAQ
 
 ### Q：使用 OpenAI Codex 必须开通 ChatGPT Plus 吗？
@@ -91,7 +93,7 @@ Codex 随 ChatGPT 订阅附带，开了 Plus / Pro 就有；Claude Code 随 Clau
 
 ## 一句话总结
 
-Codex 不单卖，开 Plus / Pro 就有；额度经常撞墙就升 Pro 100，临时不够买额度包。国内付款走支付宝 / 微信代充，不要密码，几分钟到账。
+先查登录方式和重置时间。只差一次任务时，比较等重置与单次加购；长期不足再看升档。商家付款方式不改变官方地区资格，到账以本人账号实际权益为准。
 
 **👉 [okai66.com/codex — Codex 充值与 Plus / Pro 开通](https://okai66.com/codex)**
 

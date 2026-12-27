@@ -92,7 +92,7 @@ body.no-sticky{padding-bottom:24px}body.no-sticky .sticky{display:none}
 <div class="sticky" id="sticky" role="complementary">
   <div class="sticky-in">
     <div class="sticky-text">{{CTA}}</div>
-    <a class="cta" data-sticky href="{{CTA_URL}}" target="_blank" rel="noopener">去开通 →</a>
+    <a class="cta" data-sticky href="{{CTA_URL}}" target="_blank" rel="noopener">{{STICKY_LABEL}} →</a>
     <button class="sticky-x" type="button" aria-label="关闭" onclick="document.body.classList.add('no-sticky');try{sessionStorage.setItem('hideCta','1')}catch(e){}">×</button>
   </div>
 </div>

@@ -11,9 +11,20 @@
       return;
     }
     if (inputs.some(el => !el.value || !el.validity.valid || !Number.isFinite(el.valueAsNumber))) {
-      result.textContent = '请填入有效的非负金额和费率，汇率必须大于 0。';
+      result.textContent = tool.dataset.compare === 'renewals'
+        ? '请填入非负金额（最多 2 位小数）和 1 至 36 之间的整月数。'
+        : '请填入有效的非负金额和费率，汇率必须大于 0。';
       return;
     }
+    if (tool.dataset.compare === 'renewals') {
+      const [first,renew,fixed,months] = inputs.map(input => input.valueAsNumber);
+      const a = Math.round(first * 100) + (months - 1) * Math.round(renew * 100);
+      const b = months * Math.round(fixed * 100);
+      result.textContent = months + ' 个月：A ' + yuan(a / 100) + '，B ' + yuan(b / 100)
+        + (a === b ? '，总价相同。' : '，' + (a < b ? 'A' : 'B') + ' 少付 ' + yuan(Math.abs(a - b) / 100) + '。');
+      return;
+    }
+
     const [a,b,fee] = inputs.map(input => input.valueAsNumber);
     if (inputs.length === 3) {
       result.textContent = '预计每月实付 ' + yuan(a*b*(1+fee/100));

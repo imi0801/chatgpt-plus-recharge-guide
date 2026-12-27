@@ -72,6 +72,8 @@ Pro 档位与 Go 的代充参考价：Go 约 ¥86，Pro 100 约 ¥830，Pro 200 
 | 要开 Claude Pro | 代充（只要账号 ID） | 与 Plus 接近 |
 | 预算只有几十块 | 用 Free，**不要买合租 / 共享号** | ¥0 |
 
+如果订单写着“首月特惠”，上面的单月换算只能算出第 1 期。把第 2 个月起的正常价格也填入[首期与续费总价计算器](https://imi0801.github.io/chatgpt-plus-recharge-guide/recharge-compare/)，再决定哪个渠道更划算。
+
 ## 常见问题 FAQ
 
 ### Q：ChatGPT Plus 一个月多少钱？

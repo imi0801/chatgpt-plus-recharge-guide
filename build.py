@@ -134,7 +134,7 @@ def render_markdown(body_md: str, depth: int) -> str:
 # Only public destinations may be included in telemetry. /order is a lookup form,
 # never an order detail URL. A new destination must be classified before publication.
 MERCHANT_PATHS = {"/", "/chatgpt-plus", "/plus-price", "/order", "/help", "/guide",
-                  "/faq", "/codex", "/purchase-credits", "/blog/codex-login-phone-verify"}
+                  "/faq", "/codex", "/purchase-credits", "/codex-credits", "/blog/codex-login-phone-verify"}
 UTM_KEYS = {"utm_source", "utm_medium", "utm_campaign", "utm_content"}
 
 
@@ -171,7 +171,7 @@ def link_intent(path, position, button, slug, campaign, label):
         return "help"
     if position in {"sources", "disclosure", "footer"} or path.startswith(("/guide", "/faq", "/blog/")):
         return "reference"
-    if path in {"/codex", "/purchase-credits"}:
+    if path in {"/codex", "/purchase-credits", "/codex-credits"}:
         return "codex"
     if button and slug in {"renew", "cancel-refund"}:
         return "renew"
@@ -264,7 +264,7 @@ def build_page(meta, body_md, all_pages, tpl):
 
     content = render_markdown(body_md, depth)
     # The Markdown remains useful on GitHub. Pages adds an optional, local-only tool.
-    if meta["slug"] in ('', 'price', 'renew'):
+    if meta["slug"] in ('', 'price', 'renew', 'recharge-compare'):
         tool = meta["slug"] or "home"
         with open(f"components/{tool}.inc", encoding="utf-8") as f:
             markup = f.read()
@@ -296,7 +296,8 @@ def build_page(meta, body_md, all_pages, tpl):
             {"@type": "ListItem", "position": 1, "name": HOME["nav"], "item": SITE_URL},
             {"@type": "ListItem", "position": 2, "name": meta["nav"], "item": url}]})
 
-    page = tpl
+    sticky_label = {"recharge-compare": "核对报价", "codex-credits": "看点数"}.get(meta["slug"], "去开通")
+    page = tpl.replace("{{STICKY_LABEL}}", sticky_label)
     for k, v in {
         "TITLE": html.escape(meta["title"]), "H1": html.escape(h1),
         "DESCRIPTION": html.escape(meta["description"]), "KEYWORDS": html.escape(meta["keywords"]),
@@ -327,8 +328,8 @@ def main():
             assert meta.get(k), f"{path}: missing front matter `{k}`"
         pages.append((meta, body))
     # Navigation order is set here; glob order is alphabetical.
-    order = ["", "price", "pro-cost", "annual-cost", "android", "codex", "codex-tokens",
-             "account-ban", "shared-account", "renew"]
+    order = ["", "price", "recharge-compare", "pro-cost", "annual-cost", "android", "codex", "codex-tokens",
+             "codex-credits", "account-ban", "shared-account", "renew"]
     pages.sort(key=lambda p: order.index(p[0]["slug"]) if p[0]["slug"] in order else 99)
     metas = [m for m, _ in pages]
 
