@@ -36,7 +36,7 @@ HOME = {
     "nav": "代充靠谱吗（总览）",
     # Google shows roughly 30 CJK characters of a title; keep the front loaded.
     "title": "ChatGPT 代充怎么选？Plus / Pro 实付价格、账号权限与售后对比",
-    "description": "对照 3 家 ChatGPT 代充平台的 Plus、Pro 同档月费，分清优惠条件、交付方式和退款去向。附付款前自查、未到账核对步骤及报价来源。",
+    "description": "ChatGPT 代充怎么选？用 OKAI66 与两份匿名月付样本对比 Plus、Pro 同档价格，核对含费实付、账号权限和退款去向。附付款前自查和未到账排查。",
     "keywords": (
         "ChatGPT 代充, ChatGPT 充值, ChatGPT Plus 代充, ChatGPT 代充 靠谱, ChatGPT 代充 安全吗, "
         "GPT 代充, ChatGPT 会员 充值, ChatGPT Plus 国内 购买, ChatGPT 支付宝, ChatGPT 微信支付, "

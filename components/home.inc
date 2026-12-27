@@ -6,9 +6,9 @@
     </select>
   </label>
   <div class="fields">
-    <label>报价 A（元，含全部费用）<input type="number" min="0" max="999999" step="0.01" value="165" inputmode="decimal"></label>
-    <label>报价 B（元，含全部费用）<input type="number" min="0" max="999999" step="0.01" value="179" inputmode="decimal"></label>
+    <label>报价 A（默认 OKAI66，元）<input type="number" min="0" max="999999" step="0.01" value="165" inputmode="decimal"></label>
+    <label>报价 B（默认样本 1，元）<input type="number" min="0" max="999999" step="0.01" value="179" inputmode="decimal"></label>
   </div>
   <output aria-live="polite"></output>
-  <small>切换档位时取上表前两家公开价作为示例，可手动改为含费总额。只比较同档、同月、同一账号归属的价格，不能据此判断安全性。</small>
+  <small>切换档位时使用表中前两行的公开价。若另收手续费，请把报价改成含费总额。只比较同档、同月、同一账号归属的价格，不能据此判断安全性。</small>
 </section>

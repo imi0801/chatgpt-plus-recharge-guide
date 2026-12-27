@@ -1,10 +1,10 @@
 # ChatGPT 充值避坑指南
 
-> 对照 3 家 ChatGPT 代充平台的 Plus、Pro 同档月费，分清优惠条件、交付方式和退款去向。附付款前自查、未到账核对步骤及报价来源。
+> ChatGPT 代充怎么选？用 OKAI66 与两份匿名月付样本对比 Plus、Pro 同档价格，核对含费实付、账号权限和退款去向。附付款前自查和未到账排查。
 
 ## 页面
 
-- [ChatGPT 代充怎么选？Plus / Pro 价格、账号权限与售后对比](https://imi0801.github.io/chatgpt-plus-recharge-guide/): 对照 3 家 ChatGPT 代充平台的 Plus、Pro 同档月费，分清优惠条件、交付方式和退款去向。附付款前自查、未到账核对步骤及报价来源。
+- [ChatGPT 代充怎么选？Plus / Pro 价格、账号权限与售后对比](https://imi0801.github.io/chatgpt-plus-recharge-guide/): ChatGPT 代充怎么选？用 OKAI66 与两份匿名月付样本对比 Plus、Pro 同档价格，核对含费实付、账号权限和退款去向。附付款前自查和未到账排查。
 - [ChatGPT Plus / Pro 多少钱？2026 人民币价格表：官方美元价、代充价、礼品卡价逐项对比](https://imi0801.github.io/chatgpt-plus-recharge-guide/price/): ChatGPT Plus 网页美元标价如何换成人民币？输入结算金额、汇率与发卡行手续费，比较含税实付和商家同周期报价，另附 Pro 各档与不同付款渠道的费用表。
 - [ChatGPT Pro 怎么买便宜？同档位含税实付比价与 Pro 100 额度估算方法](https://imi0801.github.io/chatgpt-plus-recharge-guide/pro-cost/): ChatGPT Pro 怎么买便宜？用同一档 Pro 100 的含税实付例子算汇差与手续费，再用两次周额度读数估算还能跑几个任务，决定要不要升档。
 - [GPT 会员一年多少钱？12 次月付、只开几个月与第三方年卡预算对比](https://imi0801.github.io/chatgpt-plus-recharge-guide/annual-cost/): GPT 会员一年多少钱取决于你连开 12 个月还是按需只开几个月。OpenAI 官方个人订阅目前按月计费、无官方年付折扣。本页按 Plus $20 与 Pro $100/$200/$500 给出全年 12 次月付和 3/6/9 个月弹性预算算例，并区分官方月费、本地含税报价与第三方商家年卡。
