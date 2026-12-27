@@ -35,12 +35,8 @@ HOME = {
     "slug": "",
     "nav": "代充靠谱吗（总览）",
     # Google shows roughly 30 CJK characters of a title; keep the front loaded.
-    "title": "ChatGPT 代充靠谱吗？2026 国内充值 Plus / Pro 避坑指南：价格、安全、流程",
-    "description": (
-        "ChatGPT 代充到底靠不靠谱？2026 年国内充值 ChatGPT Plus / Pro 的完整避坑指南："
-        "三类代充的区别、人民币价格速查、7 个判断信号、支付宝 / 微信 4 步自助开通实测、"
-        "会话信息的安全边界、掉订阅与退款处理。不要密码、不换号、安卓 iPhone 都能用。"
-    ),
+    "title": "ChatGPT 代充怎么选？Plus / Pro 实付价格、账号权限与售后对比",
+    "description": "对照 3 家 ChatGPT 代充平台的 Plus、Pro 同档月费，分清优惠条件、交付方式和退款去向。附付款前自查、未到账核对步骤及报价来源。",
     "keywords": (
         "ChatGPT 代充, ChatGPT 充值, ChatGPT Plus 代充, ChatGPT 代充 靠谱, ChatGPT 代充 安全吗, "
         "GPT 代充, ChatGPT 会员 充值, ChatGPT Plus 国内 购买, ChatGPT 支付宝, ChatGPT 微信支付, "
@@ -249,6 +245,7 @@ def tag_outbound(page: str, slug: str) -> str:
         url = html.escape(urlunsplit(parts._replace(query=urlencode(tags))))
         attrs = (f'data-entry="{entry}" data-position="{position}" data-intent="{intent}" '
                  f'data-to="{parts.path}" data-campaign="{campaign}" href="{url}"')
+        tag = tag.replace('rel="noopener"', 'rel="noopener sponsored"')
         return tag.replace(f'href="{href[1]}"', attrs) + ">" + label
 
     # Only the builder's h2 ids, context boundaries and complete anchors are needed.
@@ -266,6 +263,16 @@ def build_page(meta, body_md, all_pages, tpl):
     modified = date(*map(int, upd.groups())).isoformat() if upd else date.today().isoformat()
 
     content = render_markdown(body_md, depth)
+    # The Markdown remains useful on GitHub. Pages adds an optional, local-only tool.
+    if meta["slug"] in ('', 'price', 'renew'):
+        tool = meta["slug"] or "home"
+        with open(f"components/{tool}.inc", encoding="utf-8") as f:
+            markup = f.read()
+        marker = "<!-- page-tool -->"
+        assert content.count(marker) == 1, tool
+        content = content.replace(marker, markup)
+        tpl = tpl.replace("</head>", f'<link rel="stylesheet" href="{rel_root}tools.css">\n'
+                          f'<script defer src="{rel_root}tools.js"></script>\n</head>')
 
     nav = "".join(
         f'<a href="{rel_root}{p["slug"] + "/" if p["slug"] else ""}"'
@@ -334,6 +341,9 @@ def main():
             f.write(f'  <url><loc>{b["url"]}</loc><lastmod>{b["modified"]}</lastmod>'
                     f'<changefreq>weekly</changefreq><priority>{"1.0" if i == 0 else "0.8"}</priority></url>\n')
         f.write('</urlset>\n')
+    with open("sitemap.txt", "w", encoding="utf-8") as f:
+        for b in built:
+            f.write(b["url"] + "\n")
     with open("robots.txt", "w", encoding="utf-8") as f:
         f.write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n")
     with open("llms.txt", "w", encoding="utf-8") as f:

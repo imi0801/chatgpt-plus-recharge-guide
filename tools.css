@@ -1,0 +1,12 @@
+/* Self-contained decision aids; all reference tables remain readable without JS. */
+.aid{margin:1.2rem 0 1.6rem;padding:clamp(14px,3vw,24px);background:var(--code);border:1px solid var(--border);border-radius:14px;color:var(--fg);font-size:1rem;line-height:1.65}
+.aid header{margin-bottom:12px;font-weight:700;font-size:1.13em}
+.aid label{display:block;color:var(--muted);font-size:.9rem;font-weight:500}
+.aid .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px}
+.aid input,.aid select{display:block;min-width:0;box-sizing:border-box;width:100%;font:inherit;font-size:16px;background:var(--bg);color:var(--fg);border:1px solid var(--border);padding:10px 9px;margin:4px 0 0;border-radius:7px}
+.aid :focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.aid output{display:block;margin:14px 0 0;border-inline-start:3px solid var(--tip);padding:10px 13px;background:var(--bg);border-radius:0 8px 8px 0;font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.aid small{display:block;color:var(--muted);margin-top:9px}
+.aid[hidden],.aid [hidden]{display:none!important}
+.chosen{background:var(--tipbg);color:var(--tip);font-weight:700;white-space:nowrap}
+#plan{margin-bottom:12px}

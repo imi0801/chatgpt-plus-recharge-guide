@@ -1,13 +1,25 @@
-# ChatGPT 代充靠谱吗？2026 国内充值 ChatGPT Plus / Pro 避坑指南：价格、安全、流程、售后
+# ChatGPT 代充怎么选？Plus / Pro 价格、账号权限与售后对比
 
-> 最后更新：2026 年 12 月 24 日（北京时间）· 人民币报价按 2026 年 12 月 23 日 OKAI66 套餐页复核：Go ¥86、Plus ¥165（商家年卡 ¥1,800 / 年）、Pro 100 ¥830、Pro 200 ¥1,500、Pro 500 ¥3,800；操作截图为 2026 年 10 月界面。本文作者与 OKAI66 存在商业合作关系，文末完整披露；价格或流程变化会在这里更新，发现过期欢迎提 Issue。
+**先问两件事：需要交出什么？失败后钱退到哪里？** 如果对方索要密码、验证码、会话令牌或整段登录信息，先停下来。能在自己的账号里直接订阅时，优先使用官方支持的渠道。
 
-ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁处理售后。**不要提供密码、验证码或登录会话。** 即使会员开在自己的账号上，也要核对付款来源、订阅期限和退款条件。
+> 最后更新：2026 年 12 月 27 日。本文与 OKAI66 有商业合作，另外两家仅作公开报价样本。不是独立测评榜单，也没有逐家付款测试。截图记录的是 2026 年 10 月的界面。
+
+**同为本号月付，差价在哪里？** 以下取同一天公开的人民币月报价，按平台名称排列。不把共享账号、年卡折算或 API 额度混进来。本号是给你原有的账号开通，成品号是另给登录账号。下单前先确认归属，到账后再到设置中核对实际套餐、Pro 档位和下一账期。
+
+| 公开来源 | Plus | Pro 100 | Pro 200 | 交付与充值失败说明 |
+|---|---:|---:|---:|---|
+| [GETGPT Pro](https://getgpt.pro/) | ¥179 | ¥879 | ¥1,569 | 先买卡密，再核对账号。FAQ 要求无效卡密或失败订单在购买后 24 小时内联系，未在该条写明退款去向。 |
+| OKAI66（合作方，见下方套餐来源） | ¥165 | ¥830 | ¥1,500 | 标注本号交付、不用密码，未充成功原路退。支付页如有手续费需另计。 |
+| [PayForChat](https://www.payforchat.com/) | ¥189 | ¥889 | ¥1,620 | 需核对账号信息；首页写明失败全额退，须按条款核验，退款去向另询。 |
+
+PayForChat 页面还展示登录活动价 ¥184、¥879、¥1,600；只有结算时仍满足活动条件才采用。**未充成功、开通后掉订阅、买家主动取消是三件事**，上表只对照第一种。下单前把最终金额、交付周期和售后条款保存好，不要把账号凭证发给客服。
+
+<!-- page-tool -->
 
 > [!TIP]
-> **想用支付宝 / 微信购买 Go、Plus 或 Pro？** 下面列出第三方报价、费用和风险。能用官方渠道时优先在自己的账号内订阅；第三方付款不会改变官方的地区限制。
+> **第三方商业入口** · 付款方式不会改变官方的地区限制。核对服务与订单主体后再决定。
 >
-> **👉 [okai66.com — ChatGPT Plus / Pro 自助充值，Claude Pro 同样支持](https://okai66.com/?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_home_hero_open)**
+> **👉 [OKAI66｜核对 Plus / Pro 套餐与订单](https://okai66.com/?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_home_hero_open)**
 >
 > 想先看实操见下文 [4 步实测截图](#实测支付宝--微信-4-步自助开通-chatgpt-plus--pro)；已经扣款没到账先别重付，直接查 [充值没到账排查](https://dsom-w.github.io/chatgpt-plus-pro-recharge/not-active/)。
 
@@ -36,7 +48,7 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 
 ## 2026 年 ChatGPT 套餐人民币价格速查
 
-| 套餐 | 官方价格（美元） | OKAI66 代充参考价（2026-12-23） | 适合谁 |
+| 套餐 | 官方价格（美元） | OKAI66 代充参考价（2026-12-27） | 适合谁 |
 |---|---|---|---|
 | Free | $0 | — | 偶尔问答 |
 | Go | 视开放地区定价 | 约 ¥86 / 月（仅限无生效会员账号） | 预算敏感，官方注明部分地区可能含广告 |
@@ -85,7 +97,7 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 | 检查项 | 绿灯（可以考虑） | 红灯（直接排除） |
 |---|---|---|
 | 1. 账号凭证 | 不要求交出登录凭据 | 索要密码、验证码、会话信息或要求共享登录 |
-| 2. 价格区间 | Plus ¥160–190，Pro 100 ¥800–900 | Plus 明显低于官方成本（如 ¥130 以下） |
+| 2. 价格口径 | 同档、同周期的含费实付 | 用首月优惠或共享号冒充本号续费价 |
 | 3. 下单形态 | 独立网站，自助下单、自助查订单 | 只在闲鱼 / 微信群私人转账 |
 | 4. 付款前校验 | 付款前核对邮箱、当前套餐，拦下欠费或 Team 工作区 | 先收钱，再私聊要账号 |
 | 5. 退款规则 | 写明**不成功原路退款** | 只退站内余额、只能换服务或避而不谈 |
@@ -168,7 +180,7 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 
 ## 续费、取消自动扣费与退款规则
 
-- **代充不自动扣费**：按月开通、到期自动变回 Free，不用手动取消。想继续用时，**建议在到期前 1–2 天或到期后再续**；提前充值或 Plus 中途升 Pro 都会直接覆盖原周期，剩余天数不叠加。完整续费细则见 [ChatGPT Plus 续费与到期规则](https://imi0801.github.io/chatgpt-plus-recharge-guide/renew/)。
+- **第三方订单先看服务期**：月卡、年卡和自动续费不是一回事。确认旧渠道的续订状态、何时生效以及剩余天数如何处理，详见 [ChatGPT Plus 续费与到期规则](https://imi0801.github.io/chatgpt-plus-recharge-guide/renew/)。
 - **官网 / 商店订阅需手动取消**：网页在「设置 → 账单」，Apple / Google 在对应商店「订阅」中取消；取消后可用到当期结束，但取消不等于退款，各渠道退款条件见 [ChatGPT 订阅怎么取消与退款](https://dsom-w.github.io/chatgpt-plus-pro-recharge/cancel-refund/)。
 - **需要开发票或报销**：官方只提供英文电子收据（详见 [ChatGPT 发票与收据怎么开](https://imi0801.github.io/chatgpt-plus-guide/chatgpt-invoice-receipt/)）；第三方代充能否开国内发票及补税点规则，下单前先向客服确认。
 
@@ -186,7 +198,7 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 
 ### Q：ChatGPT Plus 代充一个月多少钱？
 
-按 2026 年 12 月 23 日核对 OKAI66 套餐页的参考价：Go 约 ¥86 / 月，Plus 约 ¥165 / 月（商家 Plus 年卡 ¥1,800 / 年），Pro 100 约 ¥830 / 月，Pro 200 约 ¥1,500 / 月，Pro 500 约 ¥3,800 / 月，随汇率小幅浮动；报价异常时先核对服务期限、账号归属和退款条件。
+按 2026 年 12 月 27 日核对 OKAI66 套餐页的参考价：Go 约 ¥86 / 月，Plus 约 ¥165 / 月（商家 Plus 年卡 ¥1,800 / 年），Pro 100 约 ¥830 / 月，Pro 200 约 ¥1,500 / 月，Pro 500 约 ¥3,800 / 月，随汇率小幅浮动；报价异常时先核对服务期限、账号归属和退款条件。
 
 ### Q：ChatGPT 官网能直接用支付宝或微信付款吗？
 
@@ -206,7 +218,7 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 
 ### Q：已经是 ChatGPT Plus，提前再充会叠加时长吗？
 
-不会叠加时长，新充值的订阅会直接覆盖旧订阅、原剩余天数作废，因此建议临近到期再续。从 Plus 升 Pro 同样按覆盖处理，Plus 剩余天数不退也不顺延。
+不一定。先核对原订阅的下次扣款日和新订单的生效日，特别留意是否覆盖旧周期。Plus 升 Pro 时，确认本次实付、是否有抵扣、何时续费，不能只按剩余天数推算。
 
 ### Q：代充 ChatGPT Plus 可以开发票或企业批量开通吗？
 
@@ -214,7 +226,7 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 
 ### Q：代充 ChatGPT 失败了钱会退回哪里？
 
-按 OKAI66的公开规则，最终未充成功的订单可经核实原路退回原支付方式（支付宝退支付宝、微信退微信）。下单前应避开只肯退站内余额的平台。
+按 OKAI66 的公开规则，最终未充成功的订单可经核实原路退回原支付方式（支付宝退支付宝、微信退微信）。下单前应避开只肯退站内余额的平台。
 
 ## 一句话总结
 
@@ -256,7 +268,7 @@ ChatGPT 代充靠谱吗？先看商家要你交出什么，再看谁收款、谁
 
 ## English summary
 
-**How to pay for ChatGPT Plus / Pro from mainland China (2026).** Check availability and payment options in your own account first. Third-party payment does not change regional restrictions. Never share passwords, verification codes or session tokens. On 2026-12-23, [okai66.com](https://okai66.com/?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_other_reference) listed Plus at ¥165/month and Pro 100/200/500 at ¥830/¥1,500/¥3,800. Review fees and refund terms before paying. If already charged, check the original order instead of paying again.
+**How to pay for ChatGPT Plus / Pro from mainland China (2026).** Check availability and payment options in your own account first. Third-party payment does not change regional restrictions. Never share passwords, verification codes or session tokens. On 2026-12-27, [okai66.com](https://okai66.com/?utm_source=imi0801-recharge-guide&utm_medium=readme&utm_campaign=home&utm_content=r04_other_reference) listed Plus at ¥165/month and Pro 100/200/500 at ¥830/¥1,500/¥3,800. Review fees and refund terms before paying. If already charged, check the original order instead of paying again.
 
 ---
 
