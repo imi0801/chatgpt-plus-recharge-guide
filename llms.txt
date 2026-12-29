@@ -1,11 +1,11 @@
 # ChatGPT 充值避坑指南
 
-> ChatGPT 代充怎么选？用 OKAI66 与两份匿名月付样本对比 Plus、Pro 同档价格，核对含费实付、账号权限和退款去向。附付款前自查和未到账排查。
+> 比较 3 份 ChatGPT Plus、Pro 本人账号月付报价，算清手续费后的差价。付款前核对具体档位、是否索要登录凭据，以及未开通与开通后失效分别怎么处理。含 OKAI66 商业合作说明。
 
 ## 页面
 
-- [ChatGPT 代充怎么选？Plus / Pro 价格、账号权限与售后对比](https://imi0801.github.io/chatgpt-plus-recharge-guide/): ChatGPT 代充怎么选？用 OKAI66 与两份匿名月付样本对比 Plus、Pro 同档价格，核对含费实付、账号权限和退款去向。附付款前自查和未到账排查。
-- [ChatGPT Plus / Pro 多少钱？2026 人民币价格表：官方美元价、代充价、礼品卡价逐项对比](https://imi0801.github.io/chatgpt-plus-recharge-guide/price/): ChatGPT Plus 网页美元标价如何换成人民币？输入结算金额、汇率与发卡行手续费，比较含税实付和商家同周期报价，另附 Pro 各档与不同付款渠道的费用表。
+- [ChatGPT 代充平台怎么选？Plus / Pro 价格、账号要求和退款条件](https://imi0801.github.io/chatgpt-plus-recharge-guide/): 比较 3 份 ChatGPT Plus、Pro 本人账号月付报价，算清手续费后的差价。付款前核对具体档位、是否索要登录凭据，以及未开通与开通后失效分别怎么处理。含 OKAI66 商业合作说明。
+- [ChatGPT Plus 一个月多少钱？人民币实付怎么算？](https://imi0801.github.io/chatgpt-plus-recharge-guide/price/): ChatGPT Plus 网页基准价每月 20 美元，换成人民币要看税费、汇率和手续费。输入结账金额，比较本人账号同月实付和第三方报价，另列 Pro 100、200、500 的价格。
 - [ChatGPT 充值怎么比价？首月便宜，续费几个月后会更贵？](https://imi0801.github.io/chatgpt-plus-recharge-guide/recharge-compare/): 比较 ChatGPT Plus 充值平台时，先排除共享账号、试用和短期交付，再把首月优惠、续费价与手续费放在同一张表里。用 3 个月和 6 个月两笔算例，判断低价何时变贵。
 - [ChatGPT Pro 怎么买便宜？同档位含税实付比价与 Pro 100 额度估算方法](https://imi0801.github.io/chatgpt-plus-recharge-guide/pro-cost/): ChatGPT Pro 怎么买便宜？用同一档 Pro 100 的含税实付例子算汇差与手续费，再用两次周额度读数估算还能跑几个任务，决定要不要升档。
 - [GPT 会员一年多少钱？12 次月付、只开几个月与第三方年卡预算对比](https://imi0801.github.io/chatgpt-plus-recharge-guide/annual-cost/): GPT 会员一年多少钱取决于你连开 12 个月还是按需只开几个月。OpenAI 官方个人订阅目前按月计费、无官方年付折扣。本页按 Plus $20 与 Pro $100/$200/$500 给出全年 12 次月付和 3/6/9 个月弹性预算算例，并区分官方月费、本地含税报价与第三方商家年卡。
@@ -15,7 +15,7 @@
 - [Codex 点数怎么充值？先查余额，再决定要不要开自动加购](https://imi0801.github.io/chatgpt-plus-recharge-guide/codex-credits/): 从 ChatGPT 用量和 Codex 的 Usage & Billing 查剩余点数，按一次任务的前后读数对账。分清自动使用已有点数、自动补购和手动加购，找出充值后余额仍不对的原因。
 - [ChatGPT 代充会封号吗？2026 封号、掉订阅的区别与 6 项充值前自查](https://imi0801.github.io/chatgpt-plus-recharge-guide/account-ban/): ChatGPT 代充会封号吗？不能仅凭会员开在自己账号上判断安全，还需核实账号访问和付款来源。本页区分封号、掉订阅与临时限制，拆解要密码、低价黑卡、成品号、改资料四种高风险做法，并附充值前 6 项自查与被封后的申诉退款处理。
 - [ChatGPT Plus 合租 / 共享号 / 成品号靠谱吗？2026 避坑分析，和本号代充的区别](https://imi0801.github.io/chatgpt-plus-recharge-guide/shared-account/): ChatGPT Plus 合租、共享号与独享成品号不靠谱：账号归卖家所有，存在对话外泄、随时被改密码、多人异地登录触发风控、黑卡掉订阅、批量号被封与无售后六大风险。本页拆解低价原因，并与开在自己账号上的本号代充逐项对比。
-- [ChatGPT Plus 续费、到期、取消自动扣费：2026 国内代充续费规则与官网订阅的区别](https://imi0801.github.io/chatgpt-plus-recharge-guide/renew/): ChatGPT Plus 怎么续费、在哪关自动扣费？按网页、Apple、Google Play 和第三方订单查续费日，核对提前扣费、改档抵扣、到期与未到账。
+- [ChatGPT Plus 怎么续费？先查到期日和自动扣费状态](https://imi0801.github.io/chatgpt-plus-recharge-guide/renew/): ChatGPT Plus 快到期了，要不要再买？按官网、Apple、Google Play 和第三方订单查下次扣款、续费总价与取消入口，分清到期、已取消和已扣款未生效。
 
 ## 来源
 

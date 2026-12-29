@@ -9,4 +9,18 @@
 .aid small{display:block;color:var(--muted);margin-top:9px}
 .aid[hidden],.aid [hidden]{display:none!important}
 .chosen{background:var(--tipbg);color:var(--tip);font-weight:700;white-space:nowrap}
-#plan{margin-bottom:12px}
+.aid[data-compare="quotes"] .fields,.aid[data-compare="monthly"] .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:520px){.aid[data-compare="monthly"] .fields{grid-template-columns:1fr}}
+@media(max-width:390px){.aid[data-compare="quotes"] .fields{grid-template-columns:1fr}}
+/* Keep each amount and plan name together on narrow screens. */
+body[data-page="home"] article .table-wrap:first-of-type :is(td,th):not(:first-child),
+body[data-page="price"] article .table-wrap:first-of-type td:last-child {
+  white-space:nowrap;
+  font-variant-numeric:tabular-nums;
+}
+@media(max-width:520px){
+  .site-head time{white-space:nowrap}
+  h1{text-wrap:balance;font-size:1.45em}
+  article .table-wrap :is(td,th){padding:7px 6px}
+  body[data-page="home"] article .table-wrap:first-of-type table{font-size:.84em}
+}

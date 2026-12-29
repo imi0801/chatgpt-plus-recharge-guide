@@ -1,24 +1,28 @@
 ---
 slug: renew
-title: ChatGPT Plus 怎么续费？到期规则、年卡与取消自动扣费
+title: ChatGPT Plus 怎么续费？查到期日、续费价格与取消自动扣费
 nav: 续费与到期
-description: ChatGPT Plus 怎么续费、在哪关自动扣费？按网页、Apple、Google Play 和第三方订单查续费日，核对提前扣费、改档抵扣、到期与未到账。
+description: ChatGPT Plus 快到期了，要不要再买？按官网、Apple、Google Play 和第三方订单查下次扣款、续费总价与取消入口，分清到期、已取消和已扣款未生效。
 keywords: ChatGPT Plus 续费, ChatGPT 取消自动续费, ChatGPT Plus 到期, ChatGPT 自动扣费, ChatGPT 取消订阅, ChatGPT Plus 怎么续, ChatGPT 续费 国内, ChatGPT Plus 到期 怎么办, ChatGPT 订阅 取消
 cta: 续费前先核对原订阅，再看第三方报价和服务期
 cta_url: https://okai66.com/
 ---
 
-# ChatGPT Plus 续费、到期、取消自动扣费：2026 国内代充续费规则与官网订阅的区别
+# ChatGPT Plus 怎么续费？先查到期日和自动扣费状态
 
-> 最后更新：2026 年 12 月 27 日 · 本页讲开通之后的事：续费、到期、取消。第一次开通看 [总览页](../)。
+**页面写着“下次扣款”，想继续用就先别再买。** 到原订阅渠道核对金额和日期。只看到“到期”，先确认自动续费是否已关、服务何时结束。已经扣款但仍是 Free，先查原单。
 
-**先看上次的收据，再看「下次扣费」还是「到期」。** 前者通常表示会续费，后者可能已关闭续订。想继续用时，如果原订阅仍在续费，不用再买一次。手机里装了 App，并不代表款是由手机商店收的。
+> 最后更新：2026 年 12 月 29 日。本文与 OKAI66 有商业合作。第一次开通可先看[本人账号代充和官方订阅的区别](../)。
+
+- **想继续用**：有首期优惠的，先用[首月价和续费价算总开销](https://imi0801.github.io/chatgpt-plus-recharge-guide/recharge-compare/)。例如首月 ¥99、以后每月 ¥169，连续 3 个月共 ¥437，不是 ¥297。这是假设报价。
+- **只想取消**：先看[取消自动续费步骤](#chatgpt-取消自动续费与取消订阅步骤官网--iphone--google-play)，回到官网、Apple 或 Google Play 的原渠道操作。取消续费与申请退款是两件事。
+- **收到两笔扣款**：对照[两笔账单的收款方和服务期](https://dsom-w.github.io/chatgpt-membership-handbook/handbook/two-charges.html)，先分清待处理、已入账和重复订阅。
 
 <!-- page-tool -->
 
 [官方取消说明](https://help.openai.com/en/articles/7232927-how-do-i-cancel-my-chatgpt-subscription) · [提前扣款与首期优惠怎么核对](https://dsom-w.github.io/chatgpt-membership-handbook/handbook/early-renewal.html)
 
-**👉 [第三方报价：OKAI66（仅适用于有意另购的用户）](https://okai66.com/)**
+**👉 [OKAI66 第三方报价｜确认原订阅不再续费后再比较](https://okai66.com/)**
 
 ## 官网 ChatGPT 自动扣费与国内代充续费规则对比
 
@@ -51,7 +55,7 @@ cta_url: https://okai66.com/
 
 **先确认旧周期怎样结束。** 例如 10 日到期，1 日就买新订单：若新服务从付款日开始且不顺延，会重叠 9 天；若明确从 10 日衔接，就没有这段重叠。没写清时不要猜，向原渠道核实后再付款。
 
-怎么查到期日：ChatGPT「设置 → 账单」或「设置 → 订阅」里有明确日期。
+在 ChatGPT 设置中的账单或订阅页面查看日期。若由 Apple 或 Google Play 收款，以相应商店的订阅记录为准。第三方订单还要核对商家约定的服务期。
 
 ![ChatGPT 设置账单页显示 Plus 会员与到期日，续费前先看这里](images/chatgpt/4-2-account.webp)
 
@@ -65,7 +69,7 @@ cta_url: https://okai66.com/
 
 ![选择支付宝或微信支付 ChatGPT Plus 续费订单](images/chatgpt/3-2-pay.webp)
 
-**👉 [去 okai66.com 续费 ChatGPT Plus / Pro（支付宝 / 微信，不要密码）](https://okai66.com/)**
+**👉 [OKAI66｜核对 Plus / Pro 续费金额与服务起止时间](https://okai66.com/)**
 
 ## ChatGPT Plus 到期变回 Free 与掉订阅怎么区分
 
@@ -85,7 +89,7 @@ cta_url: https://okai66.com/
 
 ### Q：ChatGPT Plus 怎么取消自动续费？
 
-按原购买渠道操作：官网订阅进「设置 → 订阅 → 取消订阅」，iPhone 内购进「iPhone 设置 → Apple ID → 订阅」取消；代充本来就不自动续，不需要取消。
+网页订阅到 ChatGPT 设置的账单管理中取消；iPhone 内购到 Apple 订阅中取消；安卓内购回到付款的 Google Play 账号取消。第三方订单先查有无自动扣款授权，再向原收款方核实。不要仅凭“代充”两字判断。
 
 ### Q：ChatGPT Plus 还没到期就提前续费会叠加吗？
 
